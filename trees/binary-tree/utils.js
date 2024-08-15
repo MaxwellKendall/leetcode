@@ -16,3 +16,29 @@ export function createTree(currentValue, maxHeight, currentHeight = 1) {
   return node;
 }
 
+// Helper function to create a binary tree from an array
+export function createBinaryTree(arr) {
+  if (!arr.length) return null;
+
+  const root = createNode(arr[0]);
+  const queue = [root];
+  let i = 1;
+
+  while (i < arr.length) {
+    const current = queue.shift();
+
+    if (arr[i] !== null) {
+      current.left = createNode(arr[i]);
+      queue.push(current.left);
+    }
+    i++;
+
+    if (i < arr.length && arr[i] !== null) {
+      current.right = createNode(arr[i]);
+      queue.push(current.right);
+    }
+    i++;
+  }
+
+  return root;
+}
