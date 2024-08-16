@@ -1,35 +1,6 @@
 import { reverseLinkedList } from './index';
+import { createLinkedList, linkedListToArray } from '../utils';
 
-// ListNode class definition
-class ListNode {
-  constructor(val = 0, next = null) {
-    this.val = val;
-    this.next = next;
-  }
-}
-
-// Helper function to create a linked list from an array
-const createLinkedList = (arr) => {
-  if (!arr.length) return null;
-  let head = new ListNode(arr[0]);
-  let current = head;
-  for (let i = 1; i < arr.length; i++) {
-    current.next = new ListNode(arr[i]);
-    current = current.next;
-  }
-  return head;
-};
-
-// Helper function to convert a linked list to an array
-const linkedListToArray = (head) => {
-  const arr = [];
-  let current = head;
-  while (current) {
-    arr.push(current.val);
-    current = current.next;
-  }
-  return arr;
-};
 
 describe('reverseLinkedList', () => {
   test('Example 1: Input: [1, 2, 3, 4, 5]', () => {
