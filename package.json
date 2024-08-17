@@ -6,7 +6,8 @@
   "scripts": {
     "test": "jest",
     "test:watch": "jest --watch",
-    "measure": "node scripts/run-with-perf"
+    "measure": "node scripts/run-with-perf",
+    "add-problem": "node scripts/create-new-problem"
   },
   "keywords": [],
   "author": "",
