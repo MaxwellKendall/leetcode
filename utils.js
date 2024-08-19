@@ -10,3 +10,15 @@ export function writeOutputToDisk(output, filename) {
     console.log(`Error writing file to disk: ${filename}`, e);
   }
 }
+
+export const demoWhileLoop = () => {
+  const whileLoopTest = () => {
+    let test = 1;
+    while (test > 0) {
+      test = -1; // we do not exit immediately
+      console.log('here');
+    }
+  };
+
+  whileLoopTest();
+};
