@@ -12,7 +12,7 @@
 | [Binary Search](https://leetcode.com/problems/binary-search/)                                                                | ✅     |⭐ |
 | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/)                                                    | ✅     |⭐ |
 | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)                                              | ✅     |⭐ |
-| [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/)                                                        | 📅     |   |
+| [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/)                                                        | ✅     |   |
 | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/)                                                      | 📅     |   |
 | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)                                  | 📅     |   |
 | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/)                                            | 📅     |   |

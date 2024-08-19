@@ -27,3 +27,26 @@ export const linkedListToArray = (head) => {
   }
   return arr;
 };
+
+export function createLinkedListWithCycle(arr, pos = -1, nodesPointingAtCycle = []) {
+  if (arr.length === 0) return null;
+  const head = new ListNode(arr[0]);
+  let current = head;
+  let cycleNode = null;
+
+  for (let i = 1; i < arr.length; i++) {
+    current.next = new ListNode(arr[i]);
+    if (i === pos) {
+      cycleNode = current;
+    } else if (nodesPointingAtCycle.includes(i)) {
+      current.next = cycleNode;
+    }
+    current = current.next;
+  }
+
+  if (pos !== -1) {
+    current.next = cycleNode;
+  }
+
+  return head;
+}
