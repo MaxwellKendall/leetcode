@@ -1,7 +1,7 @@
 // Function to create a new tree node
 export function createNode(value) {
   return {
-    value: value,
+    val: value,
     left: null,
     right: null,
   };
@@ -41,4 +41,25 @@ export function createBinaryTree(arr) {
   }
 
   return root;
+}
+
+export function treeToArray(root) {
+  if (!root) return [];
+  const result = [];
+  const queue = [root];
+  while (queue.length) {
+    const current = queue.shift();
+    if (current) {
+      result.push(current.val);
+      queue.push(current.left);
+      queue.push(current.right);
+    } else {
+      result.push(null);
+    }
+  }
+  // Remove trailing nulls
+  while (result[result.length - 1] === null) {
+    result.pop();
+  }
+  return result;
 }
