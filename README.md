@@ -17,3 +17,17 @@ This repository is for storing the algorithims for common programming problems. 
 ```shell
     npm run measure <path-to-executable-from-root>
 ```
+- To execute tests with efficiency:
+```javascript
+export fn = measurePerformance(someFn)
+```
+```shell
+npm run test <path to file with export above>
+```
+
+## Resources
+1. leetcode.com
+2. neetcode.io
+3. [tuf](https://takeuforward.org/plus/home)
+
+
