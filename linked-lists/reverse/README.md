@@ -1,19 +1,8 @@
 # [Prompt](https://leetcode.com/problems/reverse-linked-list/description/)
 
-Given the beginning of a singly linked list head, reverse the list, and return the new beginning of the list.
+Talking through this really helps me understand what a LL data structure really is.
 
-## Test Cases
-### Example 1:
+Important components of a LL are the `head` and the `tail`. By definition, the `tail` of a linked list is one whose `.next` value is `null`.
 
-Input: head = [0,1,2,3]
-
-Output: [3,2,1,0]
-
-### Example 2:
-Input: head = []
-
-Output: []
-Constraints:
-
-0 <= The length of the list <= 1000.
--1000 <= Node.val <= 1000
+So this task is basically just overwriting the `.next` value for each node. The `head` becomes the tail. So we know on the first iteration, the `.next` value should be `null`.
+Subsequent node's `.next` should be set to the previous node. So the task really becomes maintaining the mutable `previous` value.
