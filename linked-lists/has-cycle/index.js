@@ -10,7 +10,7 @@
  * @param {ListNode} head
  * @return {boolean}
  */
-export const hasCycle = function (head) {
+export const usingMap = function (head) {
   /**
         Steps
         1. declare a cursor to visit each node sequentially
@@ -35,3 +35,18 @@ export const hasCycle = function (head) {
   }
   return false;
 };
+
+export const usingSlowFastPointers = (head) => {
+  let slow = head;
+  let fast = head;
+  
+  while (fast && fast.next) {
+    slow = slow.next;
+    fast = fast.next.next;
+    if (slow === fast) return true;
+  }
+
+  return false;
+}
+
+export const hasCycle = usingSlowFastPointers;

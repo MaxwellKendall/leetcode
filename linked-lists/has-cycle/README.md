@@ -1,25 +1,9 @@
 # [Prompt](https://leetcode.com/problems/linked-list-cycle/description/)
-Given head, the head of a linked list, determine if the linked list has a cycle in it.
 
-There is a cycle in a linked list if there is some node in the list that can be reached again by continuously following the next pointer. Internally, pos is used to denote the index of the node that tail's next pointer is connected to. Note that pos is not passed as a parameter.
+This one is solvable using two algorithms:
 
-Return true if there is a cycle in the linked list. Otherwise, return false.
+1. Using a hash map
+2. Using "Floyd's Tortise and the Haire" two pointer implementation
 
-
-## Example 1:
-
-Input: head = [3,2,0,-4], pos = 1
-Output: true
-Explanation: There is a cycle in the linked list, where the tail connects to the 1st node (0-indexed).
-
-## Example 2:
-
-Input: head = [1,2], pos = 0
-Output: true
-Explanation: There is a cycle in the linked list, where the tail connects to the 0th node.
-
-## Example 3:
-
-Input: head = [1], pos = -1
-Output: false
-Explanation: There is no cycle in the linked list.
+Both are included. The reason why the slow/fast pointers works is because -- at most -- the difference between slow + fast will be `n - 1` where `n`
+is the length of the list. Even in such a case, the fast pointer will catch up because slow is just going by one whereas fast is going by two.
