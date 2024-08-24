@@ -11,14 +11,14 @@
  * @param {TreeNode} subRoot
  * @return {boolean}
  */
-const bfs = (a, b) => {
+const isSametree = (a, b) => {
   if (!a && !b) return true;
 
   const canPerformComparison = a && b;
   if (!canPerformComparison) return false;
 
   // when a matching root has been found, the && operator ensures both sides match
-  if (a.val === b.val) return bfs(a.left, b.left) && bfs(a.right, b.right);
+  if (a.val === b.val) return isSametree(a.left, b.left) && isSametree(a.right, b.right);
   return false;
 };
 
@@ -40,7 +40,7 @@ export const isSubtree = function (root, subRoot) {
   if (!subRoot) return true;
   if (!root) return false;
 
-  const isSameTree = bfs(root, subRoot);
+  const isSameTree = isSametree(root, subRoot);
   if (isSameTree) return true;
   return isSubtree(root.left, subRoot) || isSubtree(root.right, subRoot);
 };
