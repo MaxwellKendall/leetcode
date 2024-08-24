@@ -34,28 +34,30 @@ export const withoutLeftAndRightPointers = function (nums, target) {
 };
 
 export const withLeftAndRightPointers = function (nums, target) {
-    /**
-     * Steps
-     * 1. l = 0, r = nums.length - 1
-     * 2. while (l <= r)
-     * 3. calculate mid point between them
-     * 4. perform gt/lt analysis
-     * 5. update l or r
-     */
-    let l = 0, r = nums.length - 1;
-    while (l <= r) {
-        const mid = Math.floor((l + r) / 2);
-        if (nums[mid] > target) {
-            // update r
-            r = mid - 1;
-        } else if (nums[mid] < target) {
-            // update l
-            l = mid + 1
-        } else {
-            return mid;
-        }
+  /**
+    NOTES:
+    1. binary search is where we make a "binary" decision about which part of the array to look at
+
+    Steps
+    1. first iteration, look at the whole array, pick the middle
+    2. compare the middle to the target
+    3. if middle is less than the target, look at the right half (larger) and repeat
+    4. if middle is greater than the target, look at hte left half (smaller) and repeat
+*/
+
+  let l = 0, r = nums.length - 1;
+
+  while (l <= r) {
+    let mid = Math.floor((l + r) / 2);
+    if (nums[mid] > target) {
+      r = mid - 1;
+    } else if (nums[mid] < target) {
+      l = mid + 1;
+    } else if (nums[mid] === target) {
+      return mid;
     }
-    return -1;
+  }
+  return -1;
 }
 
 export const search = withLeftAndRightPointers;

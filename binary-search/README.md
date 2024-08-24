@@ -1,16 +1,14 @@
 # [Prompt](https://leetcode.com/problems/binary-search/description/)
-Given an array of integers nums which is sorted in ascending order, and an integer target, write a function to search target in nums. If target exists, then return its index. Otherwise, return -1.
+This is classic! Should be super easy.
 
-You must write an algorithm with O(log n) runtime complexity.
+ASSUMPTION: input is sorted order. In my explanation below I assume it is sorted in ASC order.
 
- 
-## Test Cases
-### Example 1:
-Input: nums = [-1,0,3,5,9,12], target = 9
-Output: 4
-Explanation: 9 exists in nums and its index is 4
+Basically we look at the middle of the array and compare the middle to the target; if gt we ignore the left half; if lt we ignore the right half.
 
-### Example 2:
-Input: nums = [-1,0,3,5,9,12], target = 2
-Output: -1
-Explanation: 2 does not exist in nums so return -1
+A great example in the implementation shows to use `while(l <= r)` instead of `while(l < r)` as you can see in the third test example:
+
+```javascript
+    binarySearch([5], 5);
+```
+
+If we used `while(l < r)` the while loop would never execute.

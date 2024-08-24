@@ -9,7 +9,10 @@ const testCases = {
     input: { nums: [-1, 0, 3, 5, 9, 12], target: 2 },
     expected: -1,
   },
-  // Additional test cases can be added here
+  'Example 3: Input: nums = [5], target = 5': {
+    input: { nums: [5], target: 5 },
+    expected: 0,
+  },
 };
 
 describe('search', () => {
