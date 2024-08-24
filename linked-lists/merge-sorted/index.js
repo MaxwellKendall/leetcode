@@ -11,13 +11,20 @@ function ListNode(val, next) {
  */
 export const mergeTwoLists = function (list1, list2) {
   /**
-   * Steps:
-   * 1. declare the new head and a cursor for updating the nodes in the list
-   * 2. iterate through both lists using two cursors
-   * 3. until one cursor is exhausted, take the lt value of the two lists
-   * 4. increment the cursor associated with the list which had the lt node
-   * 5. once a single cursor is exahusted, update
-   */
+    Note:
+    1. the new head of the list will be whichever head.val is smaller
+    2. given the nature of a ll, we dont have to create a new data structure
+    3. however if we did create a new data structure, that might be good, bc perhaps we dont want to mutate the inputs
+    4. given my inclination against mutating inputs, thats what ill do.
+
+    Steps:
+    1. create new list (return the newlist.next)
+    2. traverse through the lists using two cursors
+    3. compare to find the lower value
+    4. take the lower value and add it to the list
+    5. increment the new list as well as the list with the lower value from step 4
+    6. if list1 or 2 is exhausted, append the remainder of the existing list to the newList.next
+  */
   const mergedListHead = new ListNode();
   let cursor = mergedListHead,
     cursor1 = list1,
