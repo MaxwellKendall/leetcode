@@ -1,28 +1,29 @@
 export const diameterOfBinaryTree = function (root) {
   /**
-        NOTE: 
-            1. The diameter is the max depth (or height) of one side plus the max depth (or height) of the other side **of any subtree**
-            3. Yes :point-up: BUT if we calculate the max depth from the root
-        
+        Assumptions:
+        1. The length of a path can be calculated by summing together (height - 1) of both left/right
+
         Steps:
-            1. find max depth for right and left subtree
-            2. subtract one to represent the edges rather than the depth
-            3. calculate the sum
+        1. get the height of the tree on both sides
+        2. Add it together
+        3. this isnt always the longest path, however, because there could be a bigger value lower in the tree
+        4. As you get the height, keep track of the longest path
      */
 
-  let diameter = 0;
+  let longestPath = 0;
 
-  const dfs = (node) => {
+  const getHeight = (node) => {
     if (!node) return 0;
-    const right = dfs(node.right);
-    const left = dfs(node.left);
-    // calculating diamater, we omit the +1 to ensure we are counting the edges rather than the nodes.
-    diameter = Math.max(diameter, right + left);
-    // calculating the height of this node
-    return 1 + Math.max(right, left);
+
+    const left = getHeight(node.left);
+    const right = getHeight(node.right);
+
+    longestPath = Math.max(longestPath, left + right);
+
+    return 1 + Math.max(left, right);
   };
 
-  dfs(root);
+  getHeight(root);
 
-  return diameter;
+  return longestPath;
 };
