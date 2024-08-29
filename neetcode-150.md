@@ -5,6 +5,8 @@
 1. Each problem is given 45 minutes
 2. No work on Sunday
 3. Saturday is for review and digestion only.
+4. Bit manipulation problems are out of scope. (for now)
+5. Heap problems are OK to solve with a dependency import where the data structure is already implemented for you.
 
 ## Plan
 1. 2 problems per week day from from 730am - 9am (Given assumption 1: ~1.5hr per day)
@@ -38,10 +40,10 @@
 | 22  | [Happy Number](https://leetcode.com/problems/happy-number/)                                                                  |✅|| [happyNumber](two-pointers/is-happy-number/index.js)                   |[link](https://neetcode.io/problems/non-cyclical-number)     | fast and slow pointers               |
 | 23  | [Plus One](https://leetcode.com/problems/plus-one/)                                                                          |✅|| [plusOne](math/plus-one/index.js)                                      | [link](https://neetcode.io/problems/plus-one)               | basic while loop / for loop|
 | 24  | [Single Number](https://leetcode.com/problems/single-number/)                                                                | ✅ |⭐| [singleNumber](bit-manipulation/single-number/index.js)              |[link](https://neetcode.io/problems/single-number)           | bit manipulation |
-| 25  | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/)                                                          | 📅 |                                                                         |                                                             |
-| 26  | [Counting Bits](https://leetcode.com/problems/counting-bits/)                                                                | 📅 |                                                                         |                                                             |
-| 27  | [Reverse Bits](https://leetcode.com/problems/reverse-bits/)                                                                  | 📅 |                                                                         |                                                             |
-| 28  | [Missing Number](https://leetcode.com/problems/missing-number/)                                                              | 📅 |                                                                         |                                                             |
+| 25  | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/)                                                          | 📅 |                                                                         |                                                             | bit manipulation |
+| 26  | [Counting Bits](https://leetcode.com/problems/counting-bits/)                                                                | 📅 |                                                                         |                                                             | bit manipulation |
+| 27  | [Reverse Bits](https://leetcode.com/problems/reverse-bits/)                                                                  | 📅 |                                                                         |                                                             | bit manipulation |
+| 28  | [Missing Number](https://leetcode.com/problems/missing-number/)                                                              |✅|⭐| [missingNumber](bit-manipulation/missing-number/index.js)              |                                                             | bit manipulation |
 | <h4 style="font-size: 20px;">Medium (101 Problems) </h4>                                                                                                                                                                                                                        |
 | 29  | [Group Anagrams](https://leetcode.com/problems/group-anagrams/)                                                              | 📅 |                                                                         |                                                             |
 | 30  | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)                                            | 📅 |                                                                         |                                                             |
