@@ -9,7 +9,7 @@ export function createNode(value) {
 
 // Recursive function to build a binary tree of a given height
 export function createTree(currentValue, maxHeight, currentHeight = 1) {
-  if ((currentHeight > maxHeight)) return null;
+  if (currentHeight > maxHeight) return null;
   const node = createNode(currentValue);
   node.left = createTree(currentValue * 2, maxHeight, currentHeight + 1);
   node.right = createTree(currentValue * 2 + 1, maxHeight, currentHeight + 1);
@@ -25,7 +25,7 @@ export function createBinaryTree(arr) {
   let i = 1;
 
   while (i < arr.length) {
-    const current = queue.shift();
+    const current = queue.shift() || null;
 
     if (arr[i] !== null) {
       current.left = createNode(arr[i]);

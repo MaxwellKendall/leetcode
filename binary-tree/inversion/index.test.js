@@ -25,8 +25,8 @@ test('should handle a tree with only left children', () => {
   expect(treeToArray(invertedRoot)).toEqual([1, null, 2, null, 3]);
 });
 // create binary tree doesnt handle this input
-test.skip('should handle a tree with only right children', () => {
-  const root = createBinaryTree([1, null, 2, null, null, null, 3]);
+test('should handle a tree with only right children', () => {
+  const root = createBinaryTree([1, null, 2, null, 3]);
   const invertedRoot = invertBinaryTree(root);
   expect(treeToArray(invertedRoot)).toEqual([1, 2, null, 3]);
 });

@@ -22,10 +22,10 @@ const testCases = {
     input: [1, 2, null, 3],
     expected: false,
   },
-//   'should handle a tree with only right children': {
-//     input: [1, null, 2, null, null, null, 3],
-//     expected: false,
-//   },
+  'should handle a tree with only right children': {
+    input: [1, null, 2, null, 3, null, 4],
+    expected: false,
+  },
 };
 
 Object.entries(testCases).forEach(([description, { input, expected }]) => {
