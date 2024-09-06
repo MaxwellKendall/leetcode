@@ -2,11 +2,20 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Debug Jest Test: Specific",
+      "name": "Watch Jest Test: Specific",
       "type": "node",
       "request": "launch",
       "runtimeExecutable": "${workspaceFolder}/node_modules/.bin/jest",
       "args": ["--runInBand", "${fileDirname}/index.test.js", "--watch"],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen"
+    },
+    {
+      "name": "Debug Jest Test: Specific",
+      "type": "node",
+      "request": "launch",
+      "runtimeExecutable": "${workspaceFolder}/node_modules/.bin/jest",
+      "args": ["--runInBand", "${fileDirname}/index.test.js"],
       "console": "integratedTerminal",
       "internalConsoleOptions": "neverOpen"
     }
