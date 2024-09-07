@@ -5,27 +5,24 @@
 export const productExceptSelf = function (nums) {
   /**
         NOTES:
-            1. no division operator
-        Steps:
-            1. iterate through the array from left to right
-            2. as you go, update the product of [0 : i) in a global variable
-            3. in a new array, at i, update with the current value of the global var
-            4. iterate through the array from right to left
-            5. as you go, take the product of [nums.length -1 : i) and multiply it by the previous iterations product at that index
-            6. in the array from step 3, at i - 1, update sum the existing value with the current value of the global var
+            1. input is always in asc order!
+
+        STEPS:
+            1. populate array going left to right, with "product except self" relative to the left positions in the array [0:i)
+            2. mutate the array, going right to left, with "product except self" relative to the right positions in the array (i:n-1] * current value
     */
-  let leftProduct = 1;
-  let rightProduct = 1;
-  const rtrn = [];
-  for (let i = 0; i <= nums.length - 1; i++) {
-    rtrn[i] = leftProduct; // excluding self!
-    leftProduct *= nums[i];
+
+  let left = 1, right = 1;
+  const solution = [];
+  for (const num of nums) {
+    solution.push(left);
+    left *= num;
   }
-  for (let i = nums.length - 2; i >= 0; i--) {
-    rightProduct *= nums[i + 1]; // exclusing self!
-    rtrn[i] *= rightProduct;
+  for (let i = nums.length - 1; i >= 0; i--) {
+    solution[i] *= right;
+    right *= nums[i];
   }
-  return rtrn;
+  return solution;
   /**
         nums: [1, 2, 3, 4]
 
