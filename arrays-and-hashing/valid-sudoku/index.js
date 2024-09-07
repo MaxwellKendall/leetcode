@@ -1,8 +1,7 @@
 /**
  * @param {character[][]} board
  * @return {boolean}
- */
-export const isValidSudoku = function (board) {
+ */ const subOptimal = function (board) {
   /**
         NOTES:
             1. 3x3 is defined as matrix[row][column] within some range of 3 rows and 3 columns
@@ -82,3 +81,48 @@ export const isValidSudoku = function (board) {
   return Object.values(validationStatus).every((s) => s === true);
 };
 
+const optimal = (board) => {
+  /**
+        NOTES
+            1. The trick here is getting the subboxes from any position
+            2. There is a suboptimal way to accomplish this:
+                a. just build every array and check for duplicates (suboptimal)
+                b. build a set as you go (optimal)
+        
+        Steps:
+            1. come up with a hashing function where you can relate a key to:
+              a. a unique column
+              b. a unique row
+              c. a unique sub-box
+            2. doing this based on indecies is most intuitive
+              a. rows: `r-[0-8]`
+              b. columns: c-[0-8] in column 2
+              c. sub-boxes: sb-[0-8]-[0-8]: row/3, col/3
+    */
+
+  const map = {};
+  for (const row in board) {
+    for (const col in board[row]) {
+      const value = board[row][col];
+      if (value === '.') continue;
+      const [rowKey, colKey, subBoxKey] = [
+        `r-${row}`,
+        `c-${col}`,
+        `sb-${Math.floor(row / 3)}-${Math.floor(col / 3)}`,
+      ];
+      const isDuplicate =
+        map[rowKey]?.has(value) ||
+        map[colKey]?.has(value) ||
+        map[subBoxKey]?.has(value);
+      if (isDuplicate) return false;
+      map[rowKey] ? map[rowKey].add(value) : (map[rowKey] = new Set([value]));
+      map[colKey] ? map[colKey].add(value) : (map[colKey] = new Set([value]));
+      map[subBoxKey]
+        ? map[subBoxKey].add(value)
+        : (map[subBoxKey] = new Set([value]));
+    }
+  }
+  return true;
+};
+
+export const isValidSudoku = optimal;
