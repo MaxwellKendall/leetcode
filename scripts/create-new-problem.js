@@ -21,4 +21,6 @@ files.forEach((file) => {
   fs.writeFileSync(filePath, '', 'utf8');
 });
 
-console.log(`Directory and files created successfully in ${dirPath}`);
+console.log(
+  `Directory and files created successfully in ${dirPath}:\n  ${dirPath}/index.js\n  ${dirPath}/index.test.js\n ${dirPath}/README.md`
+);
