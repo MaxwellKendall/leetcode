@@ -1,5 +1,7 @@
 # [Prompt](https://leetcode.com/problems/longest-repeating-character-replacement/)
 
+Here again we are keeping track of the size of a given window. The key is around specifying the conditions where that window is "valid" and when to 
+
 Steps:
     1. Identifiy the most frequent character in a window
     2. Get the "needed swaps" for the window to be valid
