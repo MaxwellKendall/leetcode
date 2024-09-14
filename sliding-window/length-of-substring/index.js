@@ -20,21 +20,19 @@ const withSet = function (s) {
   return solution;
 };
 
-const withTwoPointers = (s) => {
-  const charSet = new Set();
-  let l = 0;
+const withTwoPointers = (str) => {
   let solution = 0;
-
-  for (let r = 0; r < s.length; r++) {
-    while (charSet.has(s[r])) {
-      charSet.delete(s[l]);
-      l++; // shrinking the size of the window
+  const s = str.split('');
+  for (let l = 0; l <= s.length - 1; l++) {
+    let r = l;
+    const window = new Set();
+    while (r < s.length && !window.has(s[r])) {
+      window.add(s[r]);
+      r += 1;
     }
-    const currentWindowSize = r - l + 1;
-    charSet.add(s[r]);
-    solution = Math.max(solution, currentWindowSize);
+    solution = Math.max(solution, window.size);
   }
   return solution;
 };
 
-export const lengthOfLongestSubstring = withTwoPointers;
+export const lengthOfLongestSubstring = withSet;

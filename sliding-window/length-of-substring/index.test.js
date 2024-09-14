@@ -3,6 +3,11 @@ import { lengthOfLongestSubstring } from './index'; // Adjust the path as necess
 describe('lengthOfLongestSubstring', () => {
   it.each([
     {
+      s: '',
+      expected: 0,
+      description: 'should return the 0 for empty string',
+    },
+    {
       s: 'abcabcbb',
       expected: 3,
       description:
