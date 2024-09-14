@@ -1,3 +1,11 @@
 # [Prompt](https://leetcode.com/problems/3sum/)
 
-This one is hard. Big flag here. I cannot get mine to pass even while looking at the solution. Definitely need to come back to this.
+Given an array of integers, return all distinct triplets which sum to 0.
+
+Steps:
+
+1. Sort the array
+2. For each element, use two pointers w. a binary search algorithim to find a sum to zero.
+3. Ensure no duplicate triplets.
+
+#two-pointers

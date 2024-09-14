@@ -17,6 +17,11 @@ describe('threeSum', () => {
       description: 'should handle edge case with an empty array',
     },
     {
+      nums: [1, 2, -2, -1],
+      expected: [],
+      description: 'should ignore duplicates',
+    },
+    {
       nums: [0],
       expected: [],
       description: 'should handle edge case with a single element',
