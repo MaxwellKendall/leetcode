@@ -13,168 +13,177 @@
 2. On Saturdays, give 2hrs to reviewing the previously completed problems.
 3. Given a start date of August 26th, 2024, with 60 working days, this goal should be accomplished on November 18th, 2024.
 
-| #   | Problem                                                                                                                      |✅ | ⭐| Implementation                                                       | Solution                                                 | Notes                      |
-| ----| ---------------------------------------------------------------------------------------------------------------------------- | - | - | -------------------------------------------------------------------- | -------------------------------------------------------- | ----------------------------
-| <h4 style="font-size: 20px;">Easy (28 Problems) </h4>                                                                                                                                                                                                                        |
-| 1   | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/)                                                      |✅ |   | [containsDuplicate](arrays-and-hashing/contains-duplicate/index.js)  | [link](https://neetcode.io/problems/contains-duplicate/) |
-| 2   | [Valid Anagram](https://leetcode.com/problems/valid-anagram/)                                                                |✅ |   | [isAnagram](arrays-and-hashing/is-anagram/index.js)                  | [link](https://neetcode.io/problems/valid-anagram/)      |
-| 3   | [Two Sum](https://leetcode.com/problems/two-sum/)                                                                            |✅ |   | [twoSum](two-pointers/two-sum/index.js)                              | [link](https://neetcode.io/problems/two-sum/)            |
-| 4   | [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)                                                          |✅ |   | [isPalindrome](two-pointers/valid-palindrome/index.js)               | [link](https://neetcode.io/problems/valid-palindrome/)   |
-| 5   | [Best Time to Buy And Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)                            |✅ |⭐ | [maxProfit](two-pointers/buy-sell-stock/index.js)                    | [link](https://neetcode.io/problems/best-time-to-buy-and-sell-stock/) | two pointers   |
-| 6   | [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)                                                        |✅ |   | [isValid](stack/valid-parentheses/index.js)                          | [link](https://neetcode.io/problems/valid-parentheses/)  |
-| 7   | [Binary Search](https://leetcode.com/problems/binary-search/)                                                                |✅ |⭐ | [search](two-pointers/index.js)                                      | [link](https://neetcode.io/problems/binary-search/)      |
-| 8   | [Reverse Linked List](https://leetcode.com/problems/reverse-linked-list/)                                                    |✅ |⭐ | [reverseList](linked-lists/reverse/index.js)                         | [link](https://neetcode.io/problems/reverse-linked-list/) |
-| 9   | [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)                                              |✅ |⭐⭐ | [mergeTwoLists](linked-lists/merge-sorted/index.js)                | [link](https://neetcode.io/problems/merge-two-sorted-lists/) |
-| 10  | [Linked List Cycle](https://leetcode.com/problems/linked-list-cycle/)                                                        |✅ |⭐⭐⭐| [hasCycle](linked-lists/has-cycle/index.js)                       | [link](https://neetcode.io/problems/linked-list-cycle/)  | solved this 3x. still hard to understand! |
-| 11  | [Invert Binary Tree](https://leetcode.com/problems/invert-binary-tree/)                                                      |✅ |   | [invertTree](binary-tree/invert-binary-tree/index.js)                | [link](https://neetcode.io/problems/invert-binary-tree/) |
-| 12  | [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)                                  |✅ |   | [maxDepth](binary-tree/maximum-depth-of-binary-tree/index.js)        | [link](https://neetcode.io/problems/maximum-depth-of-binary-tree/) |
-| 13  | [Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/)                                            |✅ |⭐ | [diameterOfBinaryTree](binary-tree/diameter/index.js)                | [link](https://neetcode.io/problems/diameter-of-binary-tree/) |
-| 14  | [Balanced Binary Tree](https://leetcode.com/problems/balanced-binary-tree/)                                                  |✅ |⭐ | [isBalanced](binary-tree/balanced-binary-tree/index.js)              | [link](https://neetcode.io/problems/balanced-binary-tree/)   |
-| 15  | [Same Tree](https://leetcode.com/problems/same-tree/)                                                                        |✅ |   | [isSameTree](binary-tree/same-tree/index.js)                         | [link](https://neetcode.io/problems/same-tree/)              | bfs
-| 16  | [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/)                                            |✅ |⭐ | [isSubTree](binary-tree/is-subtree/index.js)                         | [link](https://neetcode.io/problems/subtree-of-a-binary-tree)| bfs                                 |
-| 17  | [Kth Largest Element In a Stream](https://leetcode.com/problems/kth-largest-element-in-a-stream/)                            | 📅 |                                                                         |                                                             |
-| 18  | [Last Stone Weight](https://leetcode.com/problems/last-stone-weight/)                                                        | 📅 |                                                                         |                                                             |
-| 19  | [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/)                                                            |✅ |⭐| [climbingStairs](dynamic-programming/climbing-stairs/index.js)        | [link](https://neetcode.io/problems/climbing-stairs)        | memo, recursion, dp                  |
-| 20  | [Min Cost Climbing Stairs](https://leetcode.com/problems/min-cost-climbing-stairs/)                                          | ✅ |⭐| [climbingStairs](dynamic-programming/min-cost-climbing-stairs/index.js)| [link](https://neetcode.io/problems/min-cost-climbing-stairs)| memo, two-pointers, recursion, dp |
-| 21  | [Meeting Rooms](https://leetcode.com/problems/meeting-rooms/)                                                                |✅|| [hasOverlap](intervals/meeting-schedule/index.js)                        | [link](https://neetcode.io/problems/meeting-schedule)       | sorted list                          |
-| 22  | [Happy Number](https://leetcode.com/problems/happy-number/)                                                                  |✅|| [happyNumber](two-pointers/is-happy-number/index.js)                     | [link](https://neetcode.io/problems/non-cyclical-number)     | fast and slow pointers               |
-| 23  | [Plus One](https://leetcode.com/problems/plus-one/)                                                                          |✅|| [plusOne](math/plus-one/index.js)                                        | [link](https://neetcode.io/problems/plus-one)               | basic while loop / for loop|
-| 24  | [Single Number](https://leetcode.com/problems/single-number/)                                                                | ✅ |⭐| [singleNumber](bit-manipulation/single-number/index.js)              |[link](https://neetcode.io/problems/single-number)           | bit manipulation |
-| 25  | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/)                                                          | 📅 |                                                                         |                                                             | bit manipulation |
-| 26  | [Counting Bits](https://leetcode.com/problems/counting-bits/)                                                                | 📅 |                                                                         |                                                             | bit manipulation |
-| 27  | [Reverse Bits](https://leetcode.com/problems/reverse-bits/)                                                                  | 📅 |                                                                         |                                                             | bit manipulation |
-| 28  | [Missing Number](https://leetcode.com/problems/missing-number/)                                                              |✅|⭐| [missingNumber](bit-manipulation/missing-number/index.js)              |                                                             | bit manipulation |
-| <h4 style="font-size: 20px;">Medium (101 Problems) </h4>                                                                                                                                                                                                                        |
-| 29  | [Group Anagrams](https://leetcode.com/problems/group-anagrams/)                                                              |✅||[groupAnagrams](arrays-and-hashing/index.js)                             | [link](https://neetcode.io/problems/anagram-groups)        | hasing           |
-| 30  | [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)                                            | ✅ | |[topKFrequenet](arrays-and-hashing/top-k-frequent-elements/index.js)     | [link](https://neetcode.io/problems/top-k-elements-in-list)  | hashing         |
-| 31  | [Encode and Decode Strings](https://leetcode.com/problems/encode-and-decode-strings/)                                        | ✅ ||[encodeDecode](strings/encode-decode/index.js)                          | [link](https://neetcode.io/problems/string-encode-and-decode)| strings + encoding |
-| 32  | [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)                                  | ✅ |⭐|[productExceptSelf](arrays-and-hashing/product-of-array-except-self/index.js)| [link](https://neetcode.io/problems/products-of-array-discluding-self)| two pointers ish? |
-| 33  | [Valid Sudoku](https://leetcode.com/problems/valid-sudoku/)                                                                  | ✅ |⭐|[validSudoku](arrays-and-hashing/valid-sudoku/index.js)               | [link](https://neetcode.io/problems/valid-sudoku)           | hash set |
-| 34  | [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/)                                  | ✅ |⭐|[longestSequence](arrays-and-hashing/longest-subsequence/index.js)    | [link](https://neetcode.io/problems/longest-consecutive-sequence) | hash set |
-| <h4 style="font-size: 16px;">Setpember 9 - 13 (Two Pointers, Sliding Window, & Stack)<h4>                                                                                                                                                                                                                    |
-| 35  | [Two Sum II Input Array Is Sorted](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/)                          | ✅ |⭐|[twoSum](two-pointers/two-sum-ii/index.js)  | [link](https://neetcode.io/problems/two-integer-sum-ii)     | binary search |
-| 36  | [3Sum](https://leetcode.com/problems/3sum/)                                                                                  | ❌ |⭐|[threeSum](two-pointers/three-sum/index.js)|                          | [link](https://neetcode.io/problems/three-integer-sum)      | two pointers + binary search |
-| 37  | [Container With Most Water](https://leetcode.com/problems/container-with-most-water/)                                        | ✅ | | [maxArea](two-pointers/biggest-container/index.js)                    |[link](https://neetcode.io/problems/max-water-container)     | classic two pointers |
-| 38  | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/)|❌|⭐| [solution](sliding-window/length-of-substring/index.js)              |[link](https://neetcode.io/problems/longest-substring-without-duplicates)| classic sliding window! |
-| 39  | [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/)            |❌|⭐| [solution](sliding-window/longest-repeating-character-replacement/index.js) |[link](https://neetcode.io/problems/longest-repeating-substring-with-replacement)| sliding window |
-| 40  | [Permutation In String](https://leetcode.com/problems/permutation-in-string/)                                                |❌|⭐| [solution](sliding-window/permutation-in-string/index.js)              |[link](https://www.youtube.com/watch?v=UbyhOgBN834&ab_channel=NeetCode)| sliding window |
-| 41  | [Min Stack](https://leetcode.com/problems/min-stack/)                                                                        |✅|  |                                                                        |                                                             | this one is kinda dumb for JS
-| 42  | [Evaluate Reverse Polish Notation](https://leetcode.com/problems/evaluate-reverse-polish-notation/)                          |✅|⭐| [solution](stack/reverse-polish-notation/index.js)                     | [link](https://neetcode.io/problems/evaluate-reverse-polish-notation) | great example of a stack problem |
-| 43  | [Generate Parentheses](https://leetcode.com/problems/generate-parentheses/)                                                  |❌|⭐| [solution](stack/generate-parens/index.js)                              | [link](https://neetcode.io/problems/generate-parentheses)   | backtracking, recursion w a stack arguably not a stack question at all
-| 44  | [Daily Temperatures](https://leetcode.com/problems/daily-temperatures/)                                                      |❌|⭐| [solution](stack/daily-temperatures/index.js)                          | [link](https://neetcode.io/problems/daily-temperatures)     | another great example of the usefulness of a stack!
-| <h4 style="font-size: 16px;">Setpember 16 - 21 (10 Problems<h4>)                                                                                                                                                                                                                 |
-| 45  | [Car Fleet](https://leetcode.com/problems/car-fleet/)                                                                        |❌|⭐| [solution](stack/car-fleet/index.js)                                   | [link](https://neetcode.io/problems/car-fleet)              | 
-| 46  | [Search a 2D Matrix](https://leetcode.com/problems/search-a-2d-matrix/)                                                      |❌|⭐| [solution](arrays-and-hashing/search-2d-matrix/index.js)               | [link](https://neetcode.io/problems/search-2d-matrix)       | binary search
-| 47  | [Koko Eating Bananas](https://leetcode.com/problems/koko-eating-bananas/)                                                    |❌|⭐| [solution](arrays-and-hashing/eating-bananas/index.js)                 | [link](https://neetcode.io/problems/eating-bananas)         | binary search
-| 48  | [Find Minimum In Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)                  |❌|⭐| [solution](arrays-and-hashing/minimum-in-rotated/index.js)             | [link](https://neetcode.io/problems/find-minimum-in-rotated-sorted-array) | binary search
-| 49  | [Search In Rotated Sorted Array](https://neetcode.io/practice/search-in-rotated-sorted-array)                                |❌|⭐| [solution](binary-search/search-rotated-array/index.js)                | [link](https://neetcode.io/problems/find-target-in-rotated-sorted-array)  | binary search with pivot 
-| 50  | [Time Based Key Value Store](https://leetcode.com/problems/time-based-key-value-store/)                                      |❌|⭐| [solution](binary-search/time-based-key-value-store/index.js)          | [link](https://neetcode.io/problems/time-based-key-value-store)  | binary search
-| 51  | [Reorder List](https://leetcode.com/problems/reorder-list/)                                                                  |❌|⭐| [solution](linked-lists/reorder-list/index.js)                         | [link](https://neetcode.io/problems/reorder-linked-list)    | fast-slow pointers
-| 52  | [Remove Nth Node From End of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)                          |❌|⭐| [solution](linked-lists/remove-nth-node-from-end/)                     | [link](https://neetcode.io/problems/remove-node-from-end-of-linked-list)    | fast-slow pointers
-| 53  | [Copy List With Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/)                                |❌|⭐| [solution](linked-lists/copy-list-with-random-pointer/index.js)        | [link](https://neetcode.io/problems/copy-linked-list-with-random-pointer) | using hash map
-| 54  | [Add Two Numbers](https://leetcode.com/problems/add-two-numbers/)                                                            | 📅 |                                                                         |                                                             |
-| <h5 style="font-size: 16px;">Setpember 23 - 28 (10 Problems) </h5>                                                                                                                                                                                                                            |
-| 55  | [Find The Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/)                                        | 📅 |                                                                         |                                                             |
-| 56  | [LRU Cache](https://leetcode.com/problems/lru-cache/)                                                                        | 📅 |                                                                         |                                                             |
-| 57  | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) | 📅 |                                                                      |                                                             |
-| 58  | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/)                        | 📅 |                                                                         |                                                             |
-| 59  | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/)                                    | 📅 |                                                                         |                                                             |
-| 60  | [Count Good Nodes In Binary Tree](https://leetcode.com/problems/count-good-nodes-in-binary-tree/)                            | 📅 |                                                                         |                                                             |
-| 61  | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/)                                    | 📅 |                                                                         |                                                             |
-| 62  | [Kth Smallest Element In a Bst](https://leetcode.com/problems/kth-smallest-element-in-a-bst/)                                | 📅 |                                                                         |                                                             |
-| 63  | [Construct Binary Tree From Preorder And Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) | 📅 |                                                |                                                             |
-| 64  | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/)                                      | 📅 |                                                                         |                                                             |
-| <h5 style="font-size: 16px;">Setpember 30 - October 5 (10 Problems) </h5>                                                                                                                                                                                                                            |
-| 65  | [Kth Largest Element In An Array](https://leetcode.com/problems/kth-largest-element-in-an-array/)                            | 📅 |                                                                         |                                                             |
-| 66  | [Task Scheduler](https://leetcode.com/problems/task-scheduler/)                                                              | 📅 |                                                                         |                                                             |
-| 67  | [Design Twitter](https://leetcode.com/problems/design-twitter/)                                                              | 📅 |                                                                         |                                                             |
-| 68  | [Subsets](https://leetcode.com/problems/subsets/)                                                                            | 📅 |                                                                         |                                                             |
-| 69  | [Combination Sum](https://leetcode.com/problems/combination-sum/)                                                            | 📅 |                                                                         |                                                             |
-| 70  | [Permutations](https://leetcode.com/problems/permutations/)                                                                  | 📅 |                                                                         |                                                             |
-| 71  | [Subsets II](https://leetcode.com/problems/subsets-ii/)                                                                      | 📅 |                                                                         |                                                             |
-| 72  | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/)                                                      | 📅 |                                                                         |                                                             |
-| 73  | [Word Search](https://leetcode.com/problems/word-search/)                                                                    | 📅 |                                                                         |                                                             |
-| 74  | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/)                                            | 📅 |                                                                         |                                                             |
-| <h5 style="font-size: 16px;">October 7 - 12 (10 Problems) </h5>                                                                                                                                                                                                                            |
-| 75  | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/)                | 📅 |                                                                         |                                                             |
-| 76  | [Implement Trie Prefix Tree](https://leetcode.com/problems/implement-trie-prefix-tree/)                                      | 📅 |                                                                         |                                                             |
-| 77  | [Design Add And Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/)      | 📅 |                                                                         |                                                             |
-| 78  | [Number of Islands](https://leetcode.com/problems/number-of-islands/)                                                        | 📅 |                                                                         |                                                             |
-| 79  | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/)                                                      | 📅 |                                                                         |                                                             |
-| 80  | [Clone Graph](https://leetcode.com/problems/clone-graph/)                                                                    | 📅 |                                                                         |                                                             |
-| 81  | [Walls And Gates](https://leetcode.com/problems/walls-and-gates/)                                                            | 📅 |                                                                         |                                                             |
-| 82  | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/)                                                            | 📅 |                                                                         |                                                             |
-| 83  | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/)                                    | 📅 |                                                                         |                                                             |
-| 84  | [Surrounded Regions](https://leetcode.com/problems/surrounded-regions/)                                                      | 📅 |                                                                         |                                                             |
-| <h5 style="font-size: 16px;">October 14 - 19 (10 Problems) </h5>                                                                                                                                                                                                                            |
-| 85  | [Course Schedule](https://leetcode.com/problems/course-schedule/)                                                            | 📅 |                                                                         |                                                             |
-| 86  | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/)                                                      | 📅 |                                                                         |                                                             |
-| 87  | [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/)                                                          | 📅 |                                                                         |                                                             |
-| 88  | [Number of Connected Components In An Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) | 📅 |                                                        |                                                             |
-| 89  | [Redundant Connection](https://leetcode.com/problems/redundant-connection/)                                                  | 📅 |                                                                         |                                                             |
-| 90  | [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/)                              | 📅 |                                                                         |                                                             |
-| 91  | [Network Delay Time](https://leetcode.com/problems/network-delay-time/)                                                      | 📅 |                                                                         |                                                             |
-| 92  | [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/)                            | 📅 |                                                                         |                                                             |
-| 93  | [House Robber](https://leetcode.com/problems/house-robber/)                                                                  | 📅 |                                                                         |                                                             |
-| 94  | [House Robber II](https://leetcode.com/problems/house-robber-ii/)                                                            | 📅 |                                                                         |                                                             |
-| <h5 style="font-size: 16px;">October 21 - 26 (10 Problems) </h5>                                                                                                                                                                                                                            |
-| 95  | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/)                                | 📅 |                                                                         |                                                             |
-| 96  | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/)                                              | 📅 |                                                                         |                                                             |
-| 97  | [Decode Ways](https://leetcode.com/problems/decode-ways/)                                                                    | 📅 |                                                                         |                                                             |
-| 98  | [Coin Change](https://leetcode.com/problems/coin-change/)                                                                    | 📅 |                                                                         |                                                             |
-| 99  | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/)                                          | 📅 |                                                                         |                                                             |
-| 100 | [Word Break](https://leetcode.com/problems/word-break/)                                                                      | 📅 |                                                                         |                                                             |
-| 101 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/)                              | 📅 |                                                                         |                                                             |
-| 102 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/)                                      | 📅 |                                                                         |                                                             |
-| 103 | [Unique Paths](https://leetcode.com/problems/unique-paths/)                                                                  | 📅 |                                                                         |                                                             |
-| 104 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/)                                      | 📅 |                                                                         |                                                             |
-| <h5 style="font-size: 16px;">October 28 - November 2 (10 Problems) </h5>                                                                                                                                                                                                                            |
-| 105 | [Best Time to Buy And Sell Stock With Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/)| 📅 |                                                                         |                                                             |
-| 106 | [Coin Change II](https://leetcode.com/problems/coin-change-ii/)                                                              | 📅 |                                                                         |                                                             |
-| 107 | [Target Sum](https://leetcode.com/problems/target-sum/)                                                                      | 📅 |                                                                         |                                                             |
-| 108 | [Interleaving String](https://leetcode.com/problems/interleaving-string/)                                                    | 📅 |                                                                         |                                                             |
-| 109 | [Edit Distance](https://leetcode.com/problems/edit-distance/)                                                                | 📅 |                                                                         |                                                             |
-| 110 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)                                                          | 📅 |                                                                         |                                                             |
-| 111 | [Jump Game](https://leetcode.com/problems/jump-game/)                                                                        | 📅 |                                                                         |                                                             |
-| 112 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/)                                                                  | 📅 |                                                                         |                                                             |
-| 113 | [Gas Station](https://leetcode.com/problems/gas-station)                                                                     | 📅 |                                                                         |                                                             |
-| 114 | [Hand of Straights](https://leetcode.com/problems/hand-of-straights/)                                                        | 📅 |                                                                         |                                                             |
-| <h5 style="font-size: 16px;">November 4 - 9 (10 Problems) </h5>                                                                                                                                                                                                                            
-| 115 | [Merge Triplets to Form Target Triplet](https://leetcode.com/problems/merge-triplets-to-form-target-triplet/)                | 📅 |                                                                         |                                                             |
-| 116 | [Partition Labels](https://leetcode.com/problems/partition-labels/)                                                          | 📅 |                                                                         |                                                             |
-| 117 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/)                                          | 📅 |                                                                         |                                                             |
-| 118 | [Insert Interval](https://leetcode.com/problems/insert-interval/)                                                            | 📅 |                                                                         |                                                             |
-| 119 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/)                                                            | 📅 |                                                                         |                                                             |
-| 120 | [Non Overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/)                                        | 📅 |                                                                         |                                                             |
-| 121 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/)                                                          | 📅 |                                                                         |                                                             |
-| 122 | [Rotate Image](https://leetcode.com/problems/rotate-image/)                                                                  | 📅 |                                                                         |                                                             |
-| 123 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/)                                                                | 📅 |                                                                         |                                                             |
-| 124 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/)                                                        | 📅 |                                                                         |                                                             |
-| <h5 style="font-size: 16px;">November 11 - 16 (10 Problems) </h5>                                                                                                                                                                                                                            
-| 125 | [Pow(x, n)](https://leetcode.com/problems/powx-n/)                                                                           | 📅 |                                                                         |                                                             |
-| 126 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/)                                                          | 📅 |                                                                         |                                                             |
-| 127 | [Detect Squares](https://leetcode.com/problems/detect-squares/)                                                              | 📅 |                                                                         |                                                             |
-| 128 | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/)                                                    | 📅 |                                                                         |                                                             |
-| 129 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/)                                                            | 📅 |                                                                         |                                                             |
-| <h4 style="font-size: 20px;">Hard (21 Problems) </h4>                                                                                                                                                                                                                                   |
-| 130 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)                                                    | 📅 |                                                                         |                                                             |
-| 131 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/)                                          | 📅 |                                                                         |                                                             |
-| 132 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/)                                              | 📅 |                                                                         |                                                             |
-| 133 | [Largest Rectangle In Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/)                              | 📅 |                                                                         |                                                             |
-| 134 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/)                                    | 📅 |                                                                         |                                                             |
-| 135 | [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/)                                                  | 📅 |                                                                         |                                                             |
-| 136 | [Reverse Nodes In K Group](https://leetcode.com/problems/reverse-nodes-in-k-group/)                                          | 📅 |                                                                         |                                                             |
-| 137 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/)                                  | 📅 |                                                                         |                                                             |
-| 138 | [Serialize And Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/)                | 📅 |                                                                         |                                                             |
-| 139 | [Find Median From Data Stream](https://leetcode.com/problems/find-median-from-data-stream/)                                  | 📅 |                                                                         |                                                             |
-| 140 | [N Queens](https://leetcode.com/problems/n-queens/)                                                                          | 📅 |                                                                         |                                                             |
-| 141 | [Word Search II](https://leetcode.com/problems/word-search-ii/)                                                              | 📅 |                                                                         |                                                             |
-| 142 | [Word Ladder](https://leetcode.com/problems/word-ladder/)                                                                    | 📅 |                                                                         |                                                             |
-| 143 | [Reconstruct Itinerary](https://leetcode.com/problems/reconstruct-itinerary/)                                                | 📅 |                                                                         |                                                             |
-| 144 | [Swim In Rising Water](https://leetcode.com/problems/swim-in-rising-water/)                                                  | 📅 |                                                                         |                                                             |
-| 145 | [Alien Dictionary](https://leetcode.com/problems/alien-dictionary/)                                                          | 📅 |                                                                         |                                                             |
-| 146 | [Longest Increasing Path In a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/)                    | 📅 |                                                                         |                                                             |
-| 147 | [Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/)                                                | 📅 |                                                                         |                                                             |
-| 148 | [Burst Balloons](https://leetcode.com/problems/burst-balloons/)                                                              | 📅 |                                                                         |                                                             |
-| 149 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/)                                    | 📅 |                                                                         |                                                             |
-| 150 | [Minimum Interval to Include Each Query](https://leetcode.com/problems/minimum-interval-to-include-each-query/)              | 📅 |                                                                         |                                                             |
+### Abbreviatons
+- a&s: arrays and strings
+- 2p: Two Pointers
+- LL: LinkedList
+- dp: dynamic programming 
+- sw: sliding window
+- bs: binary search
+
+### Annotations
+⭐ = come back to this
+😓 = not finished
+
+| #   | Problem                                                               |
+| --- | ----------------------------------------------------------------------|
+| <h3 style="font-size: 20px;">Easy (28 Problems) </h3>                               |
+| 1   | [a&s containsDuplicate](arrays-and-strings/contains-duplicate/README.md) |
+| 2   | [a&s isAnagram](arrays-and-strings/is-anagram/README.md)                 |
+| 3   | [a&s - twoSum](arrays-and-strings/two-sum/README.md)                           |
+| 4   | [2p - isPalindrome](two-pointers/is-palindrome/README.md)                  |
+| 5   | ⭐ [2p - buyAndSellStock](two-pointers/buy-sell-stock/README.md)                    |
+| 6   | [stack - isValid](stack/valid-parentheses/README.md)                          |
+| 7   | ⭐ [2p - search](two-pointers/README.md)                                         |
+| 8   | ⭐ [LL - reverseList](linked-lists/reverse/README.md)                            |
+| 9   | ⭐ [LL - mergeTwoLists](linked-lists/merge-sorted/README.md)                     |
+| 10  | ⭐ [LL - hasCycle](linked-lists/has-cycle/README.md)                             |
+| 11  | [binary tree - invertTree](binary-tree/invert-binary-tree/README.md)          |
+| 12  | [binary tree - maxDepth](binary-tree/maximum-depth-of-binary-tree/README.md)  |
+| 13  | ⭐ [binary tree - diameterOfBinaryTree](binary-tree/diameter/README.md)          |
+| 14  | ⭐ [binary tree - isBalanced](binary-tree/balanced-binary-tree/README.md)        |
+| 15  | ⭐ [binary tree - isSameTree](binary-tree/same-tree/README.md)                   |
+| 16  | [binary tree - isSubTree](binary-tree/is-subtree/README.md)                   |
+| 19  | ⭐ [dp - climbingStairs](dynamic-programming/climbing-stairs/README.md)          |
+| 20  | ⭐ [dp - climbingStairs ii](dynamic-programming/min-cost-climbing-stairs/README.md) |
+| 21  | [intervals - hasOverlap](intervals/meeting-schedule/README.md)                |
+| 22  | [2p - happyNumber](two-pointers/is-happy-number/README.md)                    |
+| 23  | [math - plusOne](math/plus-one/README.md)                                     |
+| 24  | [bit manipulation - singleNumber](bit-manipulation/single-number/README.md)   |
+| 25  | [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/)           | 
+| 26  | [Counting Bits](https://leetcode.com/problems/counting-bits/)                 | 
+| 27  | [Reverse Bits](https://leetcode.com/problems/reverse-bits/)                   |
+| 28  | [bit manipulation - missingNumber](bit-manipulation/missing-number/README.md) |
+| <h3 style="font-size: 20px;">Medium (101 Problems) </h3>                                      |
+| 29  | [a&s groupAnagrams](arrays-and-strings/group-anagrams/README.md)                   |
+| 30  | [a&s topKFrequenet](arrays-and-strings/top-k-frequent-elements/README.md)          |
+| 31  | [strings - encodeDecode](strings/encode-decode/README.md)                               |
+| 32  | ⭐ [a&s productExceptSelf](arrays-and-strings/product-of-array-except-self/README.md) |
+| 33  | ⭐ [a&s validSudoku](arrays-and-strings/valid-sudoku/README.md)                       |
+| 34  | ⭐ [a&s longestSequence](arrays-and-strings/longest-subsequence/README.md)            |
+| <h4 style="font-size: 16px;"> Binary Search, Sliding Window, & Stack (Setpember 9 - 13) <h4> |
+| 35  | [bs - twoSum](binary-search/two-sum-ii/README.md)                                                               |
+| 36  | [bs - threeSum](binary-search/three-sum/README.md)                                                              |
+| 37  | [bs - maxArea](two-pointers/biggest-container/README.md)                                                        |
+| 38  | [sw - lengthOfSubstring](sliding-window/length-of-substring/README.md)                                          |
+| 39  | [sw - longestRepeatingCharacterReplacement](sliding-window/longest-repeating-character-replacement/README.md)   |
+| 40  | ⭐ [sw - permutationInString](sliding-window/permutation-in-string/README.md)                                      |
+| 42  | [stack - reversePolishNotation](stack/reverse-polish-notation/README.md)                                        |
+| 43  | [stack - generateParens](stack/generate-parens/README.md)                                                       |
+| 44  | [stack - dailyTemperatures](stack/daily-temperatures/README.md)                                                 |
+| <h4 style="font-size: 16px;">Stack, Binary Search, Linked Lists (Setpember 16 - 21)<h4>        |
+| 45  | [stack - carFleet](stack/car-fleet/README.md)                                            |
+| 46  | 😓 [bs search2dMatrix](binary-search/search-2d-matrix/README.md)                    |
+| 47  | [bs - eatingBananas](binary-search/eating-bananas/README.md)                             |
+| 48  | ⭐ [bs - minimumInRotated](binary-search/minimum-in-rotated/README.md)                    |
+| 49  | ⭐ [bs - searchRotatedarray](binary-search/search-rotated-array/README.md)                |
+| 50  | ⭐ [bs - timeBasedKeyValueStore](binary-search/time-based-key-value-store/README.md)      |
+| 51  | [LL - reorderList](linked-lists/reorder-list/README.md)                                  |
+| 52  | [LL - removeNthNodeFromEnd](linked-lists/remove-nth-node-from-end/)                      |
+| 53  | [LL - copyListWithRandomPointer](linked-lists/copy-list-with-random-pointer/README.md)   |
+| 54  | [LL - addTwoNumbers](linked-lists/add-two-numbers/README.md)                             |
+| <h4 style="font-size: 16px;">Setpember 23 - 28 (10 Problems) </h4>                             |
+| 55  | [Find The Duplicate Number](https://leetcode.com/problemsfind-the-duplicate-number/)                                        |
+| 56  | [LRU Cache](https://leetcode.com/problems/lru-cache/)                                                                        |
+| 57  | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) |
+| 58  | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/)                        |
+| 59  | [Binary Tree Right Side View](https://leetcode.com/problems/binary-tree-right-side-view/)                                    |
+| 60  | [Count Good Nodes In Binary Tree](https://leetcode.com/problems/count-good-nodes-in-binary-tree/)                            |
+| 61  | [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/)                                    |
+| 62  | [Kth Smallest Element In a Bst](https://leetcode.com/problems/kth-smallest-element-in-a-bst/)                                |
+| 63  | [Construct Binary Tree From Preorder And Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/) |
+| 64  | [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/)                                      |
+| <h4 style="font-size: 16px;">Setpember 30 - October 5 (10 Problems) </h4>                                                          |
+| 65  | ⭐ [Kth Largest Element In An Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) (Uses priority queue)   |
+| 66  | ⭐ [Task Scheduler](https://leetcode.com/problems/task-scheduler/) (Uses priority queue)                                     |
+| 67  | ⭐ [Design Twitter](https://leetcode.com/problems/design-twitter/) (Uses priority queue)                                     |
+| 68  | [Subsets](https://leetcode.com/problems/subsets/)                                                                            |
+| 69  | [Combination Sum](https://leetcode.com/problems/combination-sum/)                                                            |
+| 70  | [Permutations](https://leetcode.com/problems/permutations/)                                                                  |
+| 71  | [Subsets II](https://leetcode.com/problems/subsets-ii/)                                                                      |
+| 72  | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/)                                                      |
+| 73  | [Word Search](https://leetcode.com/problems/word-search/)                                                                    |
+| 74  | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/)                                            |
+| <h4 style="font-size: 16px;">October 7 - 12 (10 Problems) </h4>                                                                    |
+| 75  | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/)                |
+| 76  | [Implement Trie Prefix Tree](https://leetcode.com/problems/implement-trie-prefix-tree/)                                      |
+| 77  | [Design Add And Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/)      |
+| 78  | [Number of Islands](https://leetcode.com/problems/number-of-islands/)                                                        |
+| 79  | [Max Area of Island](https://leetcode.com/problems/max-area-of-island/)                                                      |
+| 80  | [Clone Graph](https://leetcode.com/problems/clone-graph/)                                                                    |
+| 81  | [Walls And Gates](https://leetcode.com/problems/walls-and-gates/)                                                            |
+| 82  | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/)                                                            |
+| 83  | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/)                                    |
+| 84  | [Surrounded Regions](https://leetcode.com/problems/surrounded-regions/)                                                      |
+| <h4 style="font-size: 16px;">October 14 - 19 (10 Problems) </h4>                                                                   |
+| 85  | [Course Schedule](https://leetcode.com/problems/course-schedule/)                                                            |
+| 86  | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/)                                                      |
+| 87  | [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/)                                                          |
+| 88  | [Number of Connected Components In An Undirected Graph](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/) |
+| 89  | [Redundant Connection](https://leetcode.com/problems/redundant-connection/)                                                  |
+| 90  | [Min Cost to Connect All Points](https://leetcode.com/problems/min-cost-to-connect-all-points/)                              |
+| 91  | [Network Delay Time](https://leetcode.com/problems/network-delay-time/)                                                      |
+| 92  | [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/)                            |
+| 93  | [House Robber](https://leetcode.com/problems/house-robber/)                                                                  |
+| 94  | [House Robber II](https://leetcode.com/problems/house-robber-ii/)                                                            |
+| <h4 style="font-size: 16px;">October 21 - 26 (10 Problems) </h4>                                                                   |
+| 95  | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/)                                |
+| 96  | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/)                                              |
+| 97  | [Decode Ways](https://leetcode.com/problems/decode-ways/)                                                                    |
+| 98  | [Coin Change](https://leetcode.com/problems/coin-change/)                                                                    |
+| 99  | [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/)                                          |
+| 100 | [Word Break](https://leetcode.com/problems/word-break/)                                                                      |
+| 101 | [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/)                              |
+| 102 | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/)                                      |
+| 103 | [Unique Paths](https://leetcode.com/problems/unique-paths/)                                                                  |
+| 104 | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/)                                      |
+| <h4 style="font-size: 16px;">October 28 - November 2 (10 Problems) </h4>                                                           ||
+| 105 | [Best Time to Buy And Sell Stock With Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/)|
+| 106 | [Coin Change II](https://leetcode.com/problems/coin-change-ii/)                                                              |
+| 107 | [Target Sum](https://leetcode.com/problems/target-sum/)                                                                      |
+| 108 | [Interleaving String](https://leetcode.com/problems/interleaving-string/)                                                    |
+| 109 | [Edit Distance](https://leetcode.com/problems/edit-distance/)                                                                |
+| 110 | [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)                                                          |
+| 111 | [Jump Game](https://leetcode.com/problems/jump-game/)                                                                        |
+| 112 | [Jump Game II](https://leetcode.com/problems/jump-game-ii/)                                                                  |
+| 113 | [Gas Station](https://leetcode.com/problems/gas-station)                                                                     |
+| 114 | [Hand of Straights](https://leetcode.com/problems/hand-of-straights/)                                                        |
+| <h4 style="font-size: 16px;">November 4 - 9 (10 Problems) </h4>                                                                    | 
+| 115 | [Merge Triplets to Form Target Triplet](https://leetcode.com/problems/merge-triplets-to-form-target-triplet/)                |
+| 116 | [Partition Labels](https://leetcode.com/problems/partition-labels/)                                                          |
+| 117 | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/)                                          |
+| 118 | [Insert Interval](https://leetcode.com/problems/insert-interval/)                                                            |
+| 119 | [Merge Intervals](https://leetcode.com/problems/merge-intervals/)                                                            |
+| 120 | [Non Overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/)                                        |
+| 121 | [Meeting Rooms II](https://leetcode.com/problems/meeting-rooms-ii/)                                                          |
+| 122 | [Rotate Image](https://leetcode.com/problems/rotate-image/)                                                                  |
+| 123 | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/)                                                                |
+| 124 | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/)                                                        |
+| <h4 style="font-size: 16px;">November 11 - 16 (10 Problems) </h4>                                                                  | 
+| 125 | [Pow(x, n)](https://leetcode.com/problems/powx-n/)                                                                           |
+| 126 | [Multiply Strings](https://leetcode.com/problems/multiply-strings/)                                                          |
+| 127 | [Detect Squares](https://leetcode.com/problems/detect-squares/)                                                              |
+| 128 | [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/)                                                    |
+| 129 | [Reverse Integer](https://leetcode.com/problems/reverse-integer/)                                                            |
+| <h3 style="font-size: 20px;">Hard (21 Problems) </h3>                                                                              |
+| 130 | [Trapping Rain Water](https://leetcode.com/problems/trapping-rain-water/)                                                    |
+| 131 | [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/)                                          |
+| 132 | [Sliding Window Maximum](https://leetcode.com/problems/sliding-window-maximum/)                                              |
+| 133 | [Largest Rectangle In Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/)                              |
+| 134 | [Median of Two Sorted Arrays](https://leetcode.com/problems/median-of-two-sorted-arrays/)                                    |
+| 135 | [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/)                                                  |
+| 136 | [Reverse Nodes In K Group](https://leetcode.com/problems/reverse-nodes-in-k-group/)                                          |
+| 137 | [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/)                                  |
+| 138 | [Serialize And Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/)                |
+| 139 | [Find Median From Data Stream](https://leetcode.com/problems/find-median-from-data-stream/)                                  |
+| 140 | [N Queens](https://leetcode.com/problems/n-queens/)                                                                          |
+| 141 | [Word Search II](https://leetcode.com/problems/word-search-ii/)                                                              |
+| 142 | [Word Ladder](https://leetcode.com/problems/word-ladder/)                                                                    |
+| 143 | [Reconstruct Itinerary](https://leetcode.com/problems/reconstruct-itinerary/)                                                |
+| 144 | [Swim In Rising Water](https://leetcode.com/problems/swim-in-rising-water/)                                                  |
+| 145 | [Alien Dictionary](https://leetcode.com/problems/alien-dictionary/)                                                          |
+| 146 | [Longest Increasing Path In a Matrix](https://leetcode.com/problems/longest-increasing-path-in-a-matrix/)                    |
+| 147 | [Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/)                                                |
+| 148 | [Burst Balloons](https://leetcode.com/problems/burst-balloons/)                                                              |
+| 149 | [Regular Expression Matching](https://leetcode.com/problems/regular-expression-matching/)                                    |
+| 150 | [Minimum Interval to Include Each Query](https://leetcode.com/problems/minimum-interval-to-include-each-query/)              |
