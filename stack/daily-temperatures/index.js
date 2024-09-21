@@ -50,7 +50,19 @@ export const withoutAStack = (temps) => {
   return solution;
 };
 
-// TODO
-const withAStack = () => {};
+const withAStack = (temperatures) => {
+  const solution = new Array(temperatures.length).fill(0);
+  const stack = []; // pair: [temp, index]
 
-export const dailyTemperatures = withoutAStack;
+  for (let i = 0; i < temperatures.length; i++) {
+    const t = temperatures[i];
+    while (stack.length > 0 && t > stack[stack.length - 1][0]) {
+      const [, stackInd] = stack.pop();
+      solution[stackInd] = i - stackInd;
+    }
+    stack.push([t, i]);
+  }
+  return solution;
+};
+
+export const dailyTemperatures = withAStack;
