@@ -83,7 +83,7 @@
 | 53  | [LL - copyListWithRandomPointer](linked-lists/copy-list-with-random-pointer/README.md)   |
 | 54  | [LL - addTwoNumbers](linked-lists/add-two-numbers/README.md)                             |
 | <h4 style="font-size: 16px;">Setpember 23 - 28 (10 Problems) </h4>                             |
-| 55  | [Find The Duplicate Number](https://leetcode.com/problemsfind-the-duplicate-number/)                                        |
+| 55  | ⭐ [Find The Duplicate Number](linked-lists/find-duplicate-number/README.md)                                                 |
 | 56  | [LRU Cache](https://leetcode.com/problems/lru-cache/)                                                                        |
 | 57  | [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/) |
 | 58  | [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/)                        |
