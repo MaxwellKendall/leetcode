@@ -1,25 +1,23 @@
 # [Neetcode](https://neetcode.io/problems/find-duplicate-integer)
 # [Leetcode](https://leetcode.com/problems/find-the-duplicate-number/submissions/1399595704/)
 
-## Why is this a Linked List problem?
+The constraints of this problem exclude (1) using a hashmap or (2) using sorting.
 
-We are given an array, and the constraints on the array suggest it should be interpreted as a linked list with a cycle.
+This requires us to concieve of the array as having values which are pointers to indecies in the array:
 
-    indecies: [ 0 , 1 , 2 , 3 , 4]
-    values  : [ a , c , b , e , d]
+[1, 3, 4, 2, 2] 
+![diagram](./example.png);
 
-    pointers: 0-2, 2-1, 1-4, 4-3
+With this conception of the problem, we conclude this problem fits neatly into the category of `Linked List Cycle Detection`.
 
-### How to conceive of an array as a linked list
+Now that we have that established, we can begin to implement a variation on the `fast/slow `pointer approach.
 
-    indecies: [ 0 , 1 , 2 , 3 , 4]
-    values  : [ 1 , 2 , 3 , 4 , 1]
+1. Identify first place of intersection where nums[slow] === nums[fast].
+2. From here, we instantiate a second slow pointer at the begining of the array.
+3. As we increment `slow` and `slow2`, their intersection point will be the start of the cycle.
 
-    > Assume the values are the `.next` pointer for the node. The `.next` value refers to another index in the array.
+Why is (3) true? Well, its a mathmatical formula. 
 
-Now you can see that the duplicate value of `1` creates a cycle at index `1`.
-
-## Why is this one so hard?
-
-The reason this is so hard is beacuse we use the fast-slow alogrithm not only to report `yes/no` but to identify the specific origin of the cycle.
 #fast-slow
+#floyds-algorithm
+#review
