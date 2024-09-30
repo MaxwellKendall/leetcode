@@ -10,16 +10,20 @@ Another example would be traversing a tree, we can do so by updating a pointer a
 or a `stack` which observe opposite norms for `popping` and `pushing`.
 
 ## Linked Lists
+
 Singly Linked:
-- [ ] [reverse](linked-lists/reverse/README.md) 
-- [ ] [merge](linked-lists/merge-sorted/README.md) 
-- [ ] [sort](linked-lists/reorder-list/README.md) 
+
+- [ ] [reverse](linked-lists/reverse/README.md)
+- [ ] [merge](linked-lists/merge-sorted/README.md)
+- [ ] [sort](linked-lists/reorder-list/README.md)
 - [ ] [detect cycle](linked-lists/has-cycle/README.md)
 
 Doubly Linked:
+
 - [ ] [mutate a linked list](linked-lists/lru-cache/README.md)
 
 Strategies:
+
 - maintaing pointers
 - returning the head of a new list
 - using fast + slow pointers
@@ -28,7 +32,6 @@ Strategies:
 
 - [ ] Easy: [isPalindrome](two-pointers/is-palindrome/README.md)
 - [ ] Easy: [buyAndSellStock](two-pointers/buy-sell-stock/README.md)
-
 
 ## Stack
 
@@ -45,4 +48,8 @@ Anytime a solution is between two obvious minimum and maximums:
 
 - [ ] Medium: [level order traversal](binary-tree/level-order-traversal/README.md)
 
-## Subsets
+## Backtracking
+
+The key in this case is to understand how we iteratively are building out the variations.
+
+- [ ] Medium: [generate subsets](backtracking/subsets/index.js)

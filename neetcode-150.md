@@ -59,7 +59,7 @@
 | 26                                                                                           | [Counting Bits](https://leetcode.com/problems/counting-bits/)                                                                                 |
 | 27                                                                                           | [Reverse Bits](https://leetcode.com/problems/reverse-bits/)                                                                                   |
 | 28                                                                                           | [bit manipulation - missingNumber](bit-manipulation/missing-number/README.md)                                                                 |
-|<h3 style="font-size: 20px;"> Medium (101 Problems) </h3>                                     |
+| <h3 style="font-size: 20px;"> Medium (101 Problems) </h3>                                    |
 | 29                                                                                           | [a&s groupAnagrams](arrays-and-strings/group-anagrams/README.md)                                                                              |
 | 30                                                                                           | [a&s topKFrequenet](arrays-and-strings/top-k-frequent-elements/README.md)                                                                     |
 | 31                                                                                           | [strings - encodeDecode](strings/encode-decode/README.md)                                                                                     |
@@ -84,10 +84,10 @@
 | 49                                                                                           | ⭐ [bs - searchRotatedarray](binary-search/search-rotated-array/README.md)                                                                    |
 | 50                                                                                           | ⭐ [bs - timeBasedKeyValueStore](binary-search/time-based-key-value-store/README.md)                                                          |
 | 51                                                                                           | [LL - reorderList](linked-lists/reorder-list/README.md)                                                                                       |
-| 52                                                                                           | [LL - removeNthNodeFromEnd](linked-lists/remove-nth-node-from-end/README.md)                                                                           |
+| 52                                                                                           | [LL - removeNthNodeFromEnd](linked-lists/remove-nth-node-from-end/README.md)                                                                  |
 | 53                                                                                           | [LL - copyListWithRandomPointer](linked-lists/copy-list-with-random-pointer/README.md)                                                        |
 | 54                                                                                           | [LL - addTwoNumbers](linked-lists/add-two-numbers/README.md)                                                                                  |
-| <h4 style="font-size: 16px;">Setpember 23 - 28 </h4>                           |
+| <h4 style="font-size: 16px;">Setpember 23 - 28 </h4>                                         |
 | 55                                                                                           | ⭐ [Find The Duplicate Number](linked-lists/find-duplicate-number/README.md)                                                                  |
 | 56                                                                                           | ⭐ [LRU Cache](linked-lists/lru-cache/README.md)                                                                                              |
 | 57                                                                                           | ⭐ [Lowest Common Ancestor of a Binary Search Tree](binary-tree/lowest-common-ancestor-binary-search-tree/README.md)                          |
@@ -97,19 +97,19 @@
 | 61                                                                                           | [Validate Binary Search Tree](binary-tree/is-valid-bst/README.md)                                                                             |
 | 62                                                                                           | [Kth Smallest Element In a Bst](binary-tree/kth-smallest/README.md)                                                                           |
 | 63                                                                                           | ⭐ [Construct Binary Tree From Preorder And Inorder Traversal](binary-tree/construct-tree-from-ordered-arrays/README.md)                      |
-| 64                                                                                           | ⭐ [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/)(Uses priority queue)                                  |
-| <h4 style="font-size: 16px;">Setpember 30 - October 5 </h4>                    |
+| 64                                                                                           | ⭐ [K Closest Points to Origin](https://leetcode.com/problems/k-closest-points-to-origin/)(Uses priority queue)                               |
+| <h4 style="font-size: 16px;">Setpember 30 - October 5 </h4>                                  |
 | 65                                                                                           | ⭐ [Kth Largest Element In An Array](https://leetcode.com/problems/kth-largest-element-in-an-array/) (Uses priority queue)                    |
 | 66                                                                                           | ⭐ [Task Scheduler](https://leetcode.com/problems/task-scheduler/) (Uses priority queue)                                                      |
 | 67                                                                                           | ⭐ [Design Twitter](https://leetcode.com/problems/design-twitter/) (Uses priority queue)                                                      |
-| 68                                                                                           | [Subsets](https://leetcode.com/problems/subsets/) Back Tracking                                                                               |
+| 68                                                                                           | [Subsets](backtracking/subsets//README.md) Back Tracking                                                                                      |
 | 69                                                                                           | [Combination Sum](https://leetcode.com/problems/combination-sum/) Back Tracking                                                               |
 | 70                                                                                           | [Permutations](https://leetcode.com/problems/permutations/) Back Tracking                                                                     |
 | 71                                                                                           | [Subsets II](https://leetcode.com/problems/subsets-ii/) Back Tracking                                                                         |
 | 72                                                                                           | [Combination Sum II](https://leetcode.com/problems/combination-sum-ii/) Back Tracking                                                         |
 | 73                                                                                           | [Word Search](https://leetcode.com/problems/word-search/) Back Tracking                                                                       |
 | 74                                                                                           | [Palindrome Partitioning](https://leetcode.com/problems/palindrome-partitioning/) Back Tracking                                               |
-| <h4 style="font-size: 16px;">October 7 - 12  </h4>                              |
+| <h4 style="font-size: 16px;">October 7 - 12 </h4>                                            |
 | 75                                                                                           | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/)                                 |
 | 76                                                                                           | [Implement Trie Prefix Tree](https://leetcode.com/problems/implement-trie-prefix-tree/)                                                       |
 | 77                                                                                           | [Design Add And Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/)                       |
@@ -120,7 +120,7 @@
 | 82                                                                                           | [Rotting Oranges](https://leetcode.com/problems/rotting-oranges/)                                                                             |
 | 83                                                                                           | [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/)                                                     |
 | 84                                                                                           | [Surrounded Regions](https://leetcode.com/problems/surrounded-regions/)                                                                       |
-| <h4 style="font-size: 16px;">October 14 - 19  </h4>                             |
+| <h4 style="font-size: 16px;">October 14 - 19 </h4>                                           |
 | 85                                                                                           | [Course Schedule](https://leetcode.com/problems/course-schedule/)                                                                             |
 | 86                                                                                           | [Course Schedule II](https://leetcode.com/problems/course-schedule-ii/)                                                                       |
 | 87                                                                                           | [Graph Valid Tree](https://leetcode.com/problems/graph-valid-tree/)                                                                           |
@@ -131,7 +131,7 @@
 | 92                                                                                           | [Cheapest Flights Within K Stops](https://leetcode.com/problems/cheapest-flights-within-k-stops/)                                             |
 | 93                                                                                           | [House Robber](https://leetcode.com/problems/house-robber/)                                                                                   |
 | 94                                                                                           | [House Robber II](https://leetcode.com/problems/house-robber-ii/)                                                                             |
-| <h4 style="font-size: 16px;">October 21 - 26  </h4>                             |
+| <h4 style="font-size: 16px;">October 21 - 26 </h4>                                           |
 | 95                                                                                           | [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/)                                                 |
 | 96                                                                                           | [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/)                                                               |
 | 97                                                                                           | [Decode Ways](https://leetcode.com/problems/decode-ways/)                                                                                     |
@@ -142,7 +142,7 @@
 | 102                                                                                          | [Partition Equal Subset Sum](https://leetcode.com/problems/partition-equal-subset-sum/)                                                       |
 | 103                                                                                          | [Unique Paths](https://leetcode.com/problems/unique-paths/)                                                                                   |
 | 104                                                                                          | [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/)                                                       |
-| <h4 style="font-size: 16px;">October 28 - November 2  </h4>                     |                                                                                                                                               |
+| <h4 style="font-size: 16px;">October 28 - November 2 </h4>                                   |                                                                                                                                               |
 | 105                                                                                          | [Best Time to Buy And Sell Stock With Cooldown](https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/)                 |
 | 106                                                                                          | [Coin Change II](https://leetcode.com/problems/coin-change-ii/)                                                                               |
 | 107                                                                                          | [Target Sum](https://leetcode.com/problems/target-sum/)                                                                                       |
@@ -153,7 +153,7 @@
 | 112                                                                                          | [Jump Game II](https://leetcode.com/problems/jump-game-ii/)                                                                                   |
 | 113                                                                                          | [Gas Station](https://leetcode.com/problems/gas-station)                                                                                      |
 | 114                                                                                          | [Hand of Straights](https://leetcode.com/problems/hand-of-straights/)                                                                         |
-| <h4 style="font-size: 16px;">November 4 - 9  </h4>                              |
+| <h4 style="font-size: 16px;">November 4 - 9 </h4>                                            |
 | 115                                                                                          | [Merge Triplets to Form Target Triplet](https://leetcode.com/problems/merge-triplets-to-form-target-triplet/)                                 |
 | 116                                                                                          | [Partition Labels](https://leetcode.com/problems/partition-labels/)                                                                           |
 | 117                                                                                          | [Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/)                                                           |
@@ -164,7 +164,7 @@
 | 122                                                                                          | [Rotate Image](https://leetcode.com/problems/rotate-image/)                                                                                   |
 | 123                                                                                          | [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/)                                                                                 |
 | 124                                                                                          | [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/)                                                                         |
-| <h4 style="font-size: 16px;">November 11 - 16  </h4>                            |
+| <h4 style="font-size: 16px;">November 11 - 16 </h4>                                          |
 | 125                                                                                          | [Pow(x, n)](https://leetcode.com/problems/powx-n/)                                                                                            |
 | 126                                                                                          | [Multiply Strings](https://leetcode.com/problems/multiply-strings/)                                                                           |
 | 127                                                                                          | [Detect Squares](https://leetcode.com/problems/detect-squares/)                                                                               |
