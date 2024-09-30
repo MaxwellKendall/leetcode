@@ -1,0 +1,48 @@
+# Notes
+
+These problems are nearly impossible unless you **observe certain facts** which are related to the properties and behaviors of the
+input or some established mechanism for traversal.
+
+A trivial example of this would be the property of sequence. If we have an array of integers, and we **observe they are sorted** we can
+capitalize on that fact by implementing binary-search.
+
+Another example would be traversing a tree, we can do so by updating a pointer and using it to populate a data-structure such as a `queue`
+or a `stack` which observe opposite norms for `popping` and `pushing`.
+
+## Linked Lists
+Singly Linked:
+- [ ] [reverse](linked-lists/reverse/README.md) 
+- [ ] [merge](linked-lists/merge-sorted/README.md) 
+- [ ] [sort](linked-lists/reorder-list/README.md) 
+- [ ] [detect cycle](linked-lists/has-cycle/README.md)
+
+Doubly Linked:
+- [ ] [mutate a linked list](linked-lists/lru-cache/README.md)
+
+Strategies:
+- maintaing pointers
+- returning the head of a new list
+- using fast + slow pointers
+
+## Two Pointers
+
+- [ ] Easy: [isPalindrome](two-pointers/is-palindrome/README.md)
+- [ ] Easy: [buyAndSellStock](two-pointers/buy-sell-stock/README.md)
+
+
+## Stack
+
+- [ ] Medium: [dailyTemperatures](stack/daily-temperatures/README.md)
+      Good way to remember previous elements in an array.
+
+## Binary Search
+
+- [ ] Medium: [eatingBananas](binary-search/eating-bananas/README.md)
+
+Anytime a solution is between two obvious minimum and maximums:
+
+## Binary Tree
+
+- [ ] Medium: [level order traversal](binary-tree/level-order-traversal/README.md)
+
+## Subsets
