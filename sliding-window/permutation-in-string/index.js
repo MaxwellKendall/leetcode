@@ -1,3 +1,57 @@
+function getDiffScore(s2, s1) {
+  let totalChars = Array.from(s1.values()).reduce((acc, curr) => acc + curr, 0);
+  for (let entry of s2.entries()) {
+    const [char, reps] = entry;
+    if (!s1.has(char)) {
+      return -1;
+    } else {
+      if (reps <= s1.get(char)) {
+        totalChars = totalChars - reps;
+      } else {
+        return -1;
+      }
+    }
+  }
+  return totalChars;
+}
+
+/**
+ * @param {string} s1
+ * @param {string} s2
+ * @return {boolean}
+ */
+function checkInclusion(s1, s2) {
+  const s1Map = s1.split("").reduce((acc, curr) => {
+    if (!acc.has(curr)) acc.set(curr, 1);
+    else acc.set(curr, acc.get(curr) + 1);
+    return acc;
+  }, new Map());
+
+  let l = 0;
+  let r = 0;
+
+  const chars = s2.split("");
+  const store = new Map();
+
+  while (r < chars.length) {
+    if (!store.has(chars[r])) store.set(chars[r], 1);
+    else store.set(chars[r], store.get(chars[r]) + 1);
+
+    const diffScore = this.getDiffScore(store, s1Map);
+
+    if (diffScore === -1) {
+      if (store.get(chars[l]) === 1) store.delete(chars[l]);
+      else store.set(chars[l], store.get(chars[l]) - 1);
+      l++;
+      r++;
+    }
+
+    if (diffScore > 0) r++;
+    if (diffScore === 0) return true;
+  }
+  return false;
+}
+
 /**
  * @param {string} s1
  * @param {string} s2
@@ -22,7 +76,7 @@ const usingWhile = function (s1, s2) {
                 d. letter is not in map
     */
   const getMap = () =>
-    s1.split('').reduce((obj, char) => {
+    s1.split("").reduce((obj, char) => {
       return { ...obj, [char]: obj[char] + 1 || 1 };
     }, {});
 
@@ -50,11 +104,11 @@ const usingFor = (s1, s2) => {
       return { ...obj, [char]: obj[char] + 1 || 1 };
     }, {});
 
-  const map = getMap(s1.split(''));
+  const map = getMap(s1.split(""));
 
   for (let l = 0; l <= s2.length - s1.length; l++) {
     let r = l + s1.length;
-    const window = s2.split('').slice(l, r);
+    const window = s2.split("").slice(l, r);
     const comparisonMap = getMap(window);
     const isSame = Object.keys(comparisonMap).every((k) => {
       return map[k] === comparisonMap[k];
@@ -62,6 +116,6 @@ const usingFor = (s1, s2) => {
     if (isSame) return true;
   }
   return false;
-}
+};
 
-export const isPermutation = usingFor;
+export const isPermutation = checkInclusion;
