@@ -1,6 +1,8 @@
 # [Leetcode](https://leetcode.com/problems/lru-cache/)
 # [Neetcode](https://neetcode.io/problems/lru-cache)
 
+@TODO Linked List: I do not understand this one. This is hard.
+
 The solution is threefold:
 1. use a hashmap for the cache;
 2. the values in the hashmap are pointers to a linked list;

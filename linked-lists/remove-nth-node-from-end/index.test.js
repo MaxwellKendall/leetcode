@@ -1,4 +1,4 @@
-import { createLinkedList, linkedListToArray } from './utils';
+import { createLinkedList, linkedListToArray } from '../utils';
 import { removeNthFromEnd } from './index';
 
 const testCases = [
