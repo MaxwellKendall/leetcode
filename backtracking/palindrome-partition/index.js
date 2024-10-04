@@ -74,24 +74,21 @@ const initial = function (s) {
 };
 
 const recursiveSolution = (str) => {
-  const solution = [];
-  const partition = [];
-  const buildPartition = (i) => {
-    if (i >= str.length) {
-      solution.push([...partition]);
-      return;
-    }
-    for (let j = i; j < str.length; j++) {
-      const substr = str.substr(i, j + 1);
-      if (isPalindrome(substr)) {
-        partition.push(substr);
-        buildPartition(j + 1);
-        partition.pop();
+    const solution = [];
+    const buildPartition = (i, part) => {
+      if (i >= str.length) {
+        solution.push([...part]);
+        return;
       }
-    }
-  };
-  buildPartition(0, []);
-  return solution;
+      for (let j = i; j < str.length; j++) {
+        const substr = str.substr(i, j - i + 1);
+        if (isPalindrome(substr)) {
+          buildPartition(j + 1, [...part, substr]);
+        }
+      }
+    };
+    buildPartition(0, []);
+    return solution;
 };
 
 export const palindromePartition = recursiveSolution;

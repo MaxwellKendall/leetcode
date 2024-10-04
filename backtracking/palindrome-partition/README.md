@@ -2,6 +2,4 @@
 
 # [Neetcode](https://neetcode.io/problems/palindrome-partitioning)
 
-@TODO backtracking review
-
 Still does not work!
