@@ -21,7 +21,7 @@ function getDiffScore(s2, s1) {
  * @return {boolean}
  */
 function checkInclusion(s1, s2) {
-  const s1Map = s1.split("").reduce((acc, curr) => {
+  const s1Map = s1.split('').reduce((acc, curr) => {
     if (!acc.has(curr)) acc.set(curr, 1);
     else acc.set(curr, acc.get(curr) + 1);
     return acc;
@@ -30,7 +30,7 @@ function checkInclusion(s1, s2) {
   let l = 0;
   let r = 0;
 
-  const chars = s2.split("");
+  const chars = s2.split('');
   const store = new Map();
 
   while (r < chars.length) {
@@ -76,7 +76,7 @@ const usingWhile = function (s1, s2) {
                 d. letter is not in map
     */
   const getMap = () =>
-    s1.split("").reduce((obj, char) => {
+    s1.split('').reduce((obj, char) => {
       return { ...obj, [char]: obj[char] + 1 || 1 };
     }, {});
 
@@ -104,11 +104,11 @@ const usingFor = (s1, s2) => {
       return { ...obj, [char]: obj[char] + 1 || 1 };
     }, {});
 
-  const map = getMap(s1.split(""));
+  const map = getMap(s1.split(''));
 
   for (let l = 0; l <= s2.length - s1.length; l++) {
     let r = l + s1.length;
-    const window = s2.split("").slice(l, r);
+    const window = s2.split('').slice(l, r);
     const comparisonMap = getMap(window);
     const isSame = Object.keys(comparisonMap).every((k) => {
       return map[k] === comparisonMap[k];
@@ -118,4 +118,34 @@ const usingFor = (s1, s2) => {
   return false;
 };
 
-export const isPermutation = checkInclusion;
+const mostIntuitive = (s1, s2) => {
+  const getHash = (str) => {
+    const arr = Array.from({ length: 26 }, () => 0);
+    str.split('').forEach((char) => {
+      const i = char.charCodeAt() - 'a'.charCodeAt();
+      arr[i]++;
+    });
+    return arr;
+  };
+
+  const isHashMatch = (arr1, arr2) => {
+    return arr1.every((_v, i) => {
+      return arr2[i] === arr1[i];
+    });
+  };
+
+  const s1Hash = getHash(s1);
+  const windowSize = s1.length;
+  let l = 0;
+  while (l <= s2.length - windowSize) {
+    if (s1.includes(s2[l])) {
+      const permutation = s2.substr(l, windowSize);
+      const hash = getHash(permutation);
+      if (isHashMatch(s1Hash, hash)) return true;
+    }
+    l += 1;
+  }
+  return false;
+};
+
+export const isPermutation = mostIntuitive;
