@@ -40,11 +40,27 @@ export const initialAttempt = function (nums) {
 };
 
 const recursive = (nums) => {
-  const solution = [nums];
+  const solution = [];
+
+  // base case
+  if (nums.length === 1) {
+    solution.push([nums[0]]);
+    return solution;
+  }
 
   for (let i = 0; i < nums.length; i++) {
     const n = nums[i];
-    const otherNums = nums.slice(0, i).concat(nums.slice(i + 1));
+    const otherNums = nums.concat();
+    otherNums.splice(i, 1); // evenutally this will just be one item
+
+    /**
+     * NOTE:
+     * given n = 1;
+     * top of stack: the values will be [[2], [3]]
+     * bottom will be: [[2, 3], [3, 2]]
+     */
+
+    // permutations: [][]string
     const permutations = recursive(otherNums);
     for (const permutation of permutations) {
       permutation.push(n);
