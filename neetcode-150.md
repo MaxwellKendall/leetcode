@@ -110,7 +110,7 @@
 | 73                                                                                           | [Word Search](backtracking/word-search/README.md) Back Tracking                                                                               |
 | 74                                                                                           | [Palindrome Partitioning](backtracking/palindrome-partition/README.md) Back Tracking                                                          |
 | <h4 style="font-size: 16px;">October 7 - 12 </h4>                                            |
-| 75                                                                                           | [Letter Combinations of a Phone Number](https://leetcode.com/problems/letter-combinations-of-a-phone-number/)                                 |
+| 75                                                                                           | [Letter Combinations of a Phone Number](backtracking/combinations-of-a-phone-number/README.md)                                 |
 | 76                                                                                           | [Implement Trie Prefix Tree](https://leetcode.com/problems/implement-trie-prefix-tree/)                                                       |
 | 77                                                                                           | [Design Add And Search Words Data Structure](https://leetcode.com/problems/design-add-and-search-words-data-structure/)                       |
 | 78                                                                                           | [Number of Islands](https://leetcode.com/problems/number-of-islands/)                                                                         |

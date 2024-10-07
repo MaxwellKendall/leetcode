@@ -50,6 +50,8 @@ Anytime a solution is between two obvious minimum and maximums:
 
 ## Backtracking
 
-The key in this case is to understand how we iteratively are building out the variations.
+- The key in this case is to understand how we iteratively are building out the variations.
+- Recursion is hard to concieve, but the best way to think about it is with a stack.
 
 - [ ] Medium: [generate subsets](backtracking/subsets/index.js)
+- [ ] Medium [combinations of a phone number](backtracking/combinations-of-a-phone-number/README.md)
