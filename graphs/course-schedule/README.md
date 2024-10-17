@@ -3,17 +3,18 @@
 
 I was trying to be clever. Should have just used what the solution requires which is a hashMap with a visited set.
 
-@TODO graphs : implement solution
+@review graphs : maintaining the visited set is what confuses me.
 
-Initial Attempt
+Solution
+
 ```javascript
 /**
  * @param {number} numCourses
  * @param {number[][]} prerequisites
  * @return {boolean}
  */
-var canFinish = function(numCourses, prerequisites) {
-    /**
+var canFinish = function (numCourses, prerequisites) {
+  /**
         numCourses: 0 indexed number
 
         Example: (good)
@@ -75,25 +76,35 @@ var canFinish = function(numCourses, prerequisites) {
                     
                       Assert: array n[i] contains no index j where n[j] also contains [i]
     */
-    if (prerequisites.length === 0) {
-        return true;
+  // adjacency list
+  const map = {};
+  for (let [prereq, course] of prerequisites) {
+    if (!map[course]) {
+      map[course] = [];
     }
-    const invalidCourses = prerequisites
-        .reduce((arr, [courseA, courseB]) => {
-            if (courseA === courseB) return [...arr, null]; // this is just dumb
-            if (arr[courseA] === null || arr[courseB] === null) return arr;
-            if (arr[courseB] && arr[courseB].includes(courseA)) {
-                // this is an undirectedNode, neither course can be taken.
-                arr[courseB] = null;
-                arr[courseA] = null;
-                return arr;
-            }
-            const existingPrForCourseA = arr[courseA] || [];
-            arr[courseA] = [...existingPrForCourseA, courseB];
-            return arr;
-        }, [])
-        .filter(n => n === null);
+    const neighbors = map[course];
+    neighbors.push(prereq);
+    map[course] = neighbors;
+  }
 
-    return invalidCourses.length === 0;
+  const visited = new Set();
+  const isCourseValid = (c) => {
+    if (visited.has(c)) return false;
+    const prereqs = map[c];
+    if (!prereqs || !prereqs.length) return true;
+    visited.add(c);
+    for (let prereq of prereqs) {
+      if (!isCourseValid(prereq)) return false;
+    }
+    visited.delete(c);
+    map[c] = [];
+    return true;
+  };
+
+  for (let c = 0; c < numCourses; c++) {
+    // check every course
+    if (!isCourseValid(c)) return false;
+  }
+  return true;
 };
 ```
