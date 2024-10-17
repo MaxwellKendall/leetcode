@@ -1,7 +1,7 @@
 [Leetcode](https://leetcode.com/problems/course-schedule-ii/description/)
 [Neetcode](https://neetcode.io/problems/course-schedule-ii)
 
-@TODO graphs implement solution
+@review: again, the visited set clearing and setting is confusing me
 
 @takeaways
 
@@ -29,6 +29,7 @@ var findOrder = function (numCourses, prerequisites) {
     */
 
   const prereqsByCourse = {};
+
   for (let i = 0; i < prerequisites.length; i++) {
     const [prereq, prereqOf] = prerequisites[i];
     if (!prereqsByCourse[prereqOf]) {
@@ -36,32 +37,30 @@ var findOrder = function (numCourses, prerequisites) {
     }
     prereqsByCourse[prereqOf].push(prereq);
   }
+
   const solution = [];
   const cycle = new Set();
   const confirmedValid = new Set();
+
   const isValidSequencing = (course) => {
-    if (confirmedValid.has(course)) return true;
-    if (!prereqsByCourse[course] || prereqsByCourse[course].length === 0)
-      return true;
     if (cycle.has(course)) return false;
+    if (confirmedValid.has(course)) return true;
+    const prereqs = prereqsByCourse[course] || [];
 
     cycle.add(course);
-
-    // check pre-reqs
-    for (let i = 0; i < prereqsByCourse[course].length; i++) {
-      if (!isValidSequencing(prereqsByCourse[course][i])) return false;
+    for (let i = 0; i < prereqs.length; i++) {
+      if (!isValidSequencing(prereqs[i])) return false;
     }
-    // all good
+
+    cycle.delete(course);
     confirmedValid.add(course);
-    cycle.delete(course); // reset
-    solution.push(course);
+    // solution.push(course);
+    solution.unshift(course); // why do I have to use this?
     return true;
   };
 
   for (let i = 0; i < numCourses; i++) {
-    if (!isValidSequencing(i)) {
-      return [];
-    }
+    if (!isValidSequencing(i)) return [];
   }
   return solution;
 };
