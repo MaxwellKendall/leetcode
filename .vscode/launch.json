@@ -18,6 +18,14 @@
       "args": ["--runInBand", "${fileDirname}/index.test.js"],
       "console": "integratedTerminal",
       "internalConsoleOptions": "neverOpen"
+    },
+    {
+      "name": "Python: Unittest",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${fileDirname}/test.py",
+      "console": "integratedTerminal",
+      "justMyCode": true
     }
   ]
 }
