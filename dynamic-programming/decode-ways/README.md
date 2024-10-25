@@ -1,6 +1,6 @@
 [Neetcode](https://neetcode.io/problems/decode-ways)
 
-@review solution
+@review dp
 
 I honestly don't get this at all. Use [this solution](https://www.youtube.com/watch?v=Y4bGiguOYfU&ab_channel=CodewithCarter). The one from neetcode
 is not great.

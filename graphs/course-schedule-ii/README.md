@@ -1,7 +1,7 @@
 [Leetcode](https://leetcode.com/problems/course-schedule-ii/description/)
 [Neetcode](https://neetcode.io/problems/course-schedule-ii)
 
-@review: again, the visited set clearing and setting is confusing me
+@review graphs again, the visited set clearing and setting is confusing me
 
 @takeaways
 

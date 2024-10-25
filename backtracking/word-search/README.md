@@ -2,6 +2,6 @@
 
 # [Neetcode](https://neetcode.io/problems/search-for-word)
 
-@TODO backtracking
+@review backtracking
 
 This one is pretty intuitive actually. Doesnt pass every test in LC.

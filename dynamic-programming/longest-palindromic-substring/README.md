@@ -5,7 +5,7 @@ Here we implement a different approach toward detecting palidromes. Instead of l
 each string, we start at the middle and expand outward (starting at l = 0, r = 1 for even; l = 0, r = 0 for odd
 palindromes)
 
-@review implement this one again
+@review dp
 
 ```javascript
     longestPalindrome(s) {

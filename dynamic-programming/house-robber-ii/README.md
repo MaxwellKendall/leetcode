@@ -1,7 +1,7 @@
 [Leetcode](https://leetcode.com/problems/house-robber-ii/description/)
 [Neetcode](https://neetcode.io/problems/house-robber-ii)
 
-@review dynamic-programming
+@review dp
 
 Over-complicated this with using mutable index-based variables. The solution was much easier
 by just updating the input at the callsite.
