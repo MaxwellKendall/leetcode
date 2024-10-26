@@ -8,20 +8,24 @@ Understanding this problem serves as a foundation for understanding a bunch of d
  * @param {number[]} nums
  * @return {number}
  */
-var houseRobber = function (nums) {
+export const solution = function (nums) {
   /**
-        Approach
-            - this is a combinatorial problem
-            - we need to determine when to take the money or not
-            - 
-    */
+    Reduce this problem to a sub-problem
+
+    Given three integers: last, prev, current
+    Determine what combination is most profitable:
+        - last + currrent OR
+        - prev
+
+    The "previous" variable is a reliable return because each variable is 
+    cumulative and this value represents the last solution.
+  */
   let last = 0,
     prev = 0;
-  // [last, prev, current]
   for (let num of nums) {
-    let current = Math.max(last + num, prev);
+    let solution = Math.max(last + num, prev);
     last = prev;
-    prev = current;
+    prev = solution;
   }
   return prev;
 };

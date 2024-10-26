@@ -28,8 +28,11 @@ const tests = {
 };
 
 describe('houseRobber', () => {
-  for (const [description, { input, expected }] of Object.entries(tests)) {
-    it(description, () => {
+  for (const [description, { input, expected, ...test }] of Object.entries(
+    tests
+  )) {
+    const testFn = test.only ? it.only : it;
+    testFn(description, () => {
       const result = houseRobber(input);
       expect(result).toBe(expected);
     });
