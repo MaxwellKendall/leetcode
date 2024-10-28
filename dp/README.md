@@ -1,4 +1,6 @@
-@TODO:
+Decision Tree -> Memoization -> DP
+
+@TODO: Review
 1. diagram problems using a decision tree
 2. identify the variety of patterns in this domain
 
