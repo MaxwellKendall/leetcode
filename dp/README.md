@@ -1,4 +1,10 @@
+## Progressive Approach
 Decision Tree -> Memoization -> DP
+
+## Summary
+Many of these problems are a cumulative update of a cache. So we 
+set the cache once, then iteratively and conditionally update it 
+as we go along. For example, [here](longest-increasing-subsequence/README.md).
 
 @TODO: Review
 1. diagram problems using a decision tree
