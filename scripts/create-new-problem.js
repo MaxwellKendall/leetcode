@@ -32,7 +32,7 @@ files.forEach((file) => {
   writtenFiles.push(file);
 });
 
-const successLog = writtenFiles.reduce((str, file) => `${str} ${file}\n`, '');
+const successLog = writtenFiles.reduce((str, file) => `${str} ${dirPath}/${file}\n`, '');
 console.log(
   `\n\nDirectory and files created successfully in ${dirPath}:\n${successLog}`
 );
