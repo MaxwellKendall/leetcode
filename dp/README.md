@@ -1,5 +1,8 @@
+Dynamic Programming is about identifying "sub-problems."
+
 ## Progressive Approach
-Decision Tree -> Memoization -> DP
+1 Dimensional (Memoization): Decision Tree -> Memoization -> DP 
+2 Dimensional (Tabluation): Grid 
 
 ## Summary
 Many of these problems are a cumulative update of a cache. So we 
