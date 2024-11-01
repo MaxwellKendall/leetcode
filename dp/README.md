@@ -1,18 +1,15 @@
-Dynamic Programming is about identifying "sub-problems."
+Dynamic Programming is about defining "sub-problems" and a procedure to solve them dynamically based on the following optimizations:
+1. Parameterized inputs
+2. Caching the results of previous problems and answering the current problems by refering the cache
+3. Only storing a partial 
 
 ## Progressive Approach
-1 Dimensional (Memoization): Decision Tree -> Memoization -> DP 
-2 Dimensional (Tabluation): Grid 
+Decision Tree -> Memoization -> DP 
 
-## Summary
-Many of these problems are a cumulative update of a cache. So we 
-set the cache once, then iteratively and conditionally update it 
-as we go along. For example, [here](longest-increasing-subsequence/README.md).
+## Cache Shape: Hashmap
 
-@TODO: Review
-1. diagram problems using a decision tree
-2. identify the variety of patterns in this domain
+## Cache Shape: 2D Array
+Sometimes we can best represent the decision tree as a grid. Consider the following examples.
 
-## Dynamic Programming
-- These problems can be written out using a decision tree where every value in a set has to be computed
-- Utilize a cache, deduce the answer of an unset key from a previously set key
+- [coin-change-ii](./coin-change-ii/README.md) where each cell represents the number of ways you can sum to a given amount (defined by the columns or x axis) using a given coin (defined by the rows or the y-axis)!['coin-change-ii'](./coin-change-ii/coin-change-ii.png)
+- [unique-paths](./unique-paths/README.md)
