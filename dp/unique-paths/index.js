@@ -3,7 +3,44 @@
  * @param {*} m number of rows
  * @param {*} n number of columns per row
  */
-const solution = function (m, n) {
+const bruteForce = function (m, n) {
+  const dfs = (i, j) => {
+    if (i === m - 1 && j === n - 1) {
+      return 1;
+    }
+    if (i >= m || j >= n) {
+      return 0;
+    }
+    return dfs(i + 1, j) + dfs(i, j + 1);
+  };
+  return dfs(0, 0);
+};
+
+const memoized = function (m, n) {
+  const cache = new Map();
+
+  const dfs = (i, j) => {
+    const key = `${i},${j}`;
+    if (cache.has(key)) {
+      return cache.get(key);
+    }
+    if (i === m - 1 && j === n - 1) {
+      cache.set(key, 1);
+      return 1;
+    }
+    if (i >= m || j >= n) {
+      cache.set(key, 1);
+      return 0;
+    }
+    const result = dfs(i + 1, j) + dfs(i, j + 1);
+    cache.set(key, result);
+    return cache.get(key);
+  };
+
+  return dfs(0, 0);
+};
+
+const optimized = function (m, n) {
   // every cell in the bottom row only has one path
   let lastRow = new Array(n).fill(1);
 
@@ -23,4 +60,4 @@ const solution = function (m, n) {
   return lastRow[0];
 };
 
-export const uniquePaths = solution;
+export const uniquePaths = optimized;
