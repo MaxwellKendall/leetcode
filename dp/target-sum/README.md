@@ -11,39 +11,22 @@ NOTE: was able to diagram this successfully with a decision tree, which is good.
  * @param {number} target
  * @return {number}
  */
-var findTargetSumWays = function (nums, target) {
-  /**
-        call each index
-        - recursively use + or -
-        - set a cache for each return
-    */
+const memoized = function (nums, target) {
   const cache = new Map();
-  let solution = 0;
 
-  const dfs = (i, runningTotal) => {
-    if (i >= nums.length) {
-      return runningTotal === target ? 1 : 0;
+  const dfs = (i, total) => {
+    const key = `${i}:${total}`;
+    if (cache.has(key)) {
+      return cache.get(key);
     }
-    const positiveKey = `+${i}`;
-    const negativeKey = `-${i}`;
-
-    if (positiveKey in cache) {
-      solution += cache[positiveKey];
+    if (i === nums.length) {
+      return total === target ? 1 : 0;
     }
-    if (negativeKey in cache) {
-      solution += cache[negativeKey];
-      return;
-    }
-    const negative = runningTotal + nums[i] * -1;
-    const positive = runningTotal + nums[i];
-
-    cache[negativeKey] = dfs(i + 1, negative);
-    cache[positiveKey] = dfs(i + 1, positive);
-
-    return cache[negativeKey] + cache[positiveKey];
+    const result = dfs(i + 1, total + nums[i]) + dfs(i + 1, total - nums[i]);
+    cache.set(key, result);
+    return result;
   };
 
-  dfs(0, 0);
-  return solution;
+  return dfs(0, 0);
 };
 ```
