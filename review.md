@@ -1,7 +1,7 @@
 # Notes
 
-These problems are nearly impossible unless you **observe certain facts** which are related to the properties and behaviors of the
-input or some established mechanism for traversal.
+These problems are nearly impossible unless you **observe certain facts** which are related to the properties and
+behaviors of the input or some established mechanism for traversal.
 
 A trivial example of this would be the property of sequence. If we have an array of integers, and we **observe they are sorted** we can
 capitalize on that fact by implementing binary-search.
@@ -55,3 +55,30 @@ Anytime a solution is between two obvious minimum and maximums:
 
 - [ ] Medium: [generate subsets](backtracking/subsets/index.js)
 - [ ] Medium [combinations of a phone number](backtracking/combinations-of-a-phone-number/README.md)
+
+## Trie/Prefix Tree
+
+One thing I am really starting to see is the value of using a "cursor" like variable
+to traverse through a data structure. We do this with tries, linked lists, and sort of
+with trees?
+
+It makes a lot of sense, given enough practice!
+
+## Graphs: Adjacency List
+
+[Video](https://neetcode.io/courses/dsa-for-beginners/31)
+A lot of these problems (linked lists) are solved using pointers.
+Take a look at this behavior of the `Map` datastructure in javascript:
+
+![map.png](./js-map-pointers.png);
+
+👆 This datastructure respects the reference of a variable allowing us to distinguish between equivalent
+values stored under different references in memory.
+
+- [BFS](graphs/islands-and-treasure/README.md)
+- [BFS](graphs/rotting-oranges/README.md)
+
+Union Find:
+
+- [identify connected components in a graph](graphs/connected-components/README.md)
+- [identify cycles or "redudnant connections" within a graph](graphs/redundant-connection/README.md)
