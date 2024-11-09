@@ -1,9 +1,9 @@
-// @todo implement greedy solution
-
-// Approach: recursion -> memo -> dp
-// - reverse question: from end index, can you reach the first index?
-// - nums[i] = maximum indecies to increment
-//     - Each nums[i] = maximum of nums[i] (n) decisions
+/**
+ * Approach: recursion -> memo -> dp
+ *  - reverse question: from end index, can you reach the first index?
+ *  - nums[i] = maximum indecies to increment
+ *     - Each nums[i] = maximum of nums[i] (n) decisions
+ */
 
 var recursive = function (nums) {
   /**
@@ -76,11 +76,13 @@ function greedy(nums) {
   let goal = nums.length - 1;
 
   for (let i = nums.length - 2; i >= 0; i--) {
+    // we can reach the "goal index" from this index
     if (i + nums[i] >= goal) {
       goal = i;
     }
   }
 
+  // we have a path from this index to the original goal
   return goal === 0;
 }
 
