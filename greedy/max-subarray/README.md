@@ -1,9 +1,6 @@
 [Leetcode](https://leetcode.com/problems/maximum-subarray/description/)
 [Neetcode](https://neetcode.io/problems/maximum-subarray)
 
-@todo review [Kadane's algorithm](https://neetcode.io/courses/advanced-algorithms/0)
-@todo implement solution
-
 ```javascript
     let max = nums[0], curSum = 0;
     for (const num of nums) {
@@ -35,3 +32,4 @@ Brute force, generate every subarray, would be cubic:
 
 The key insight here is just to set a flag when the previous value is negative
 
+#kadanes-algorithm
