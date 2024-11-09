@@ -1,9 +1,6 @@
 [Neetcode](https://neetcode.io/problems/jump-game-ii)
 
-@todo greedy implement the greedy solution
-
 Recursive:
-
 ```javascript
 var jump = function (nums) {
   // minimum # of steps to get to the end of the array
