@@ -20,12 +20,24 @@
       "internalConsoleOptions": "neverOpen"
     },
     {
+      "name": "Python: Pytest",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "pytest",
+      "args": [
+        "-v",
+        "--tb=short",
+        "${fileDirname}/test.py"
+      ],
+      "console": "integratedTerminal"
+    },
+    {
       "name": "Python: Unittest",
       "type": "debugpy",
       "request": "launch",
       "program": "${fileDirname}/test.py",
       "console": "integratedTerminal",
       "justMyCode": true
-    }
+    },
   ]
 }
