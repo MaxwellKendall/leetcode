@@ -8,7 +8,9 @@
     "test:watch": "jest --watch",
     "measure": "node scripts/run-with-perf",
     "add-problem": "node scripts/create-new-problem",
-    "add-problem:python": "node scripts/create-new-problem --python"
+    "add-problem:python": "node scripts/create-new-problem --python",
+    "test:python": "pytest",
+    "test:python:watch": "pytest -f"
   },
   "keywords": [],
   "author": "",
