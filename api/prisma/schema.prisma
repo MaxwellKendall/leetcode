@@ -1,0 +1,57 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// User solutions for each problem
+model Solution {
+  id        String   @id @default(cuid())
+  
+  // Problem identification
+  pattern   String   // e.g., "graphs", "dp"
+  slug      String   // e.g., "number-of-islands"
+  
+  // Solution content
+  code      String   // User's solution code
+  
+  // Status
+  passed    Boolean  @default(false)
+  
+  // Metadata
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  
+  // Optional: user identification (for multi-user support)
+  userId    String?
+  
+  @@unique([pattern, slug, userId])
+  @@index([pattern, slug])
+  @@index([userId])
+}
+
+// Track problem completion
+model ProblemProgress {
+  id        String   @id @default(cuid())
+  
+  pattern   String
+  slug      String
+  
+  // Progress tracking
+  completed Boolean  @default(false)
+  attempts  Int      @default(0)
+  bestTime  Int?     // Best execution time in ms
+  
+  // Metadata
+  firstAttemptAt DateTime @default(now())
+  completedAt    DateTime?
+  
+  // Optional user identification
+  userId    String?
+  
+  @@unique([pattern, slug, userId])
+  @@index([userId])
+}
