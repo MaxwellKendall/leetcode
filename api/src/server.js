@@ -1,5 +1,6 @@
 import express from 'express';
 import cors from 'cors';
+import { runTests } from './sandbox.js';
 
 const app = express();
 const PORT = process.env.PORT || 3001;
@@ -24,24 +25,13 @@ app.post('/api/run-tests', async (req, res) => {
     return res.status(400).json({
       success: false,
       error: 'Missing code or tests',
+      output: '',
     });
   }
 
   try {
-    // TODO: Implement sandboxed test execution
-    // Options:
-    // 1. isolated-vm for in-process sandboxing
-    // 2. Docker containers for full isolation
-    // 3. AWS Lambda / Cloudflare Workers for serverless execution
-
-    // For now, return a placeholder
-    res.json({
-      success: true,
-      output: 'Test execution sandbox not yet implemented.\n\nThis will run your tests in an isolated environment.',
-      testsPassed: 0,
-      testsFailed: 0,
-      totalTests: 0,
-    });
+    const result = await runTests(code, tests);
+    res.json(result);
   } catch (error) {
     res.status(500).json({
       success: false,

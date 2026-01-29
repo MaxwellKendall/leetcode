@@ -22,30 +22,41 @@ Execute tests for submitted code.
 ```json
 {
   "success": true,
-  "output": "...",
-  "testsPassed": 5,
+  "output": "📄 index.test.js\n  ✅ test case 1\n  ✅ test case 2\n\nTests: 2 passed, 0 failed, 2 total\n🎉 All tests passed!",
+  "testsPassed": 2,
   "testsFailed": 0,
-  "totalTests": 5
+  "totalTests": 2
 }
 ```
+
+## How It Works
+
+1. Receives code and test content from the frontend
+2. Creates a temporary sandbox directory
+3. Writes `index.js` and `index.test.js` to the sandbox
+4. Runs Jest with:
+   - 10 second timeout
+   - 128MB memory limit
+   - JSON output parsing
+5. Returns formatted results
+6. Cleans up sandbox directory
+
+## Security Features
+
+- **Timeout**: 10 second max execution time
+- **Memory limit**: 128MB via `--max-old-space-size`
+- **Output limit**: 50KB max output
+- **Isolation**: Each test runs in a fresh temp directory
+- **Cleanup**: Sandbox deleted after each run
 
 ## Deployment (Railway)
 
 1. Create a new Railway project
 2. Connect this repo, set root to `api/`
 3. Railway auto-detects Node.js
-4. Set environment variables if needed
-5. Deploy!
+4. Deploy!
 
-## Security Considerations
-
-Code execution is dangerous. The sandbox implementation should:
-
-- Use `isolated-vm` or similar for V8 isolation
-- Set strict timeouts (e.g., 5 seconds)
-- Limit memory usage
-- Block network access
-- Block filesystem access
+Then set `LEETCODE_API_URL` in your Vercel frontend to point to the Railway URL.
 
 ## Local Development
 
